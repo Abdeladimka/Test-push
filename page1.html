@@ -1,0 +1,561 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!-- ===== Meta ===== -->
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- ===== Favicon ===== -->
+    <link rel="icon" type="image/x-icon" href="./assets/imgs/favicon.webp" />
+
+    <!-- ===== Title ===== -->
+    <title>Abdeladim Kouaouri-  BLOG</title>
+
+    <!-- ===== LineAwesome ===== -->
+    <link rel="stylesheet"
+          href="https://maxst.icons8.com/vue-static/landings/line-awesome/line-awesome/1.3.0/css/line-awesome.min.css" />
+
+
+    <!-- ===== Fonts ===== -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin=crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400..700;1,400..700&family=Inter+Tight:ital,wght@0,100..900;1,100..900&display=swap"
+          rel="stylesheet" />
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css" />
+    <!-- ===== Stylesheet ===== -->
+    <link rel="stylesheet" href="./assets/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="./assets/css/style.css" />
+    <link rel="stylesheet" href="./assets/css/responsive.css" />
+    <script src="https://cdn.emailjs.com/dist/email.min.js"></script>
+     <!--======== Slider links =========-->
+     <link rel="stylesheet" href="./style3d.css">
+     <link rel="stylesheet" href="./styleUN.css">
+
+       <style>
+           
+   
+           .slider-container {
+               width: 100%;
+               overflow: hidden;
+               position: relative;
+           }
+   
+           .slider3d {
+               display: flex;
+               width: calc(40 * 250px); /* 40 images * 250px */
+               animation: slide 60s infinite linear; /* Réduire la vitesse à 60s */
+           }
+   
+           .slide {
+               flex: 0 0 250px; /* Largeur maximale de 250px */
+               height: 350px; /* Hauteur normale */
+               margin: 0 10px; /* Réduire l'espacement entre les slides */
+               transition: transform 0.5s ease, z-index 0.5s, height 0.5s ease, border-radius 0.5s ease;
+               position: relative;
+               z-index: 1;
+               border-radius: 10px; /* Border-radius par défaut */
+               overflow: hidden;
+           }
+   
+           .slide img {
+               width: 100%;
+               height: 100%;
+               object-fit: cover;
+               transition: transform 0.5s ease;
+           }
+   
+           @keyframes slide {
+               0% { transform: translateX(0); }
+               100% { transform: translateX(calc(-250px * 40)); } /* Défilement total de 40 slides */
+           }
+   
+           .slide:hover {
+               height: 375px; /* Hauteur augmentée au survol */
+               border-radius: 10px; /* Maintien du border-radius au survol */
+           }
+           @media only screen and (max-width: 400px) {
+               /* ===== # Hero ===== */
+   .hero-sec {
+    
+       z-index: 1;
+      
+       min-height: 600px;
+   }
+   
+   
+   
+   .hero-footer-wrap {
+    height:30px;
+    margin-top:10px;
+   }
+   .hero-sec .hero-footer-wrap .hero-footer-right a,
+   .hero-sec .hero-footer-wrap p {
+       padding-top: 2opx;
+     
+   }
+   
+   /* Hero sec 2 */
+   .hero-sec2 {
+       height: 76vh;
+   }
+   
+   .hero-sec2 .hero-sec-content {
+       padding-bottom: 10px;
+   }
+   /* Hero sec 3 */
+   .hero-sec3 {
+       height: auto;
+       margin-bottom: 30px;
+       display: flex;
+       margin-top: 10px;
+   }
+   
+   
+   /* ===== # Header ===== */
+   .header-wrap {
+       padding: 34px 40px;
+       border-bottom: 1px solid rgba(0, 0, 0, 0.16);
+       width: 100%;
+   }
+   
+           }
+
+           /* style bllog*/
+
+           /* Centrer le conteneur et lui donner un style épuré */
+.container {
+    text-align: center;
+    padding: 50px;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+/* Style des boutons inspiré par Apple */
+.page-btn {
+    display: block;
+    width: 100%;
+    max-width: 400px;
+    margin: 15px auto;
+    padding: 20px;
+    font-size: 20px;
+    background-color: #f5f5f7; /* Couleur gris clair */
+    color: #1d1d1f; /* Gris foncé */
+    text-decoration: none;
+    border-radius: 12px;
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.1); /* Ombre subtile */
+    transition: background-color 0.3s ease, transform 0.2s ease; /* Transition pour hover */
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+/* Effet hover pour un look élégant */
+.page-btn:hover {
+    background-color: #d1d1d6; /* Gris plus foncé au survol */
+    transform: translateY(-3px); /* Légère élévation */
+    box-shadow: 0 12px 20px rgba(0, 0, 0, 0.15); /* Ombre renforcée */
+}
+
+/* Style du titre principal */
+h1 {
+    font-size: 36px;
+    color: #1d1d1f; /* Couleur du texte principale dans le style Apple */
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    margin-bottom: 40px;
+}
+
+       </style>
+</head>
+
+<body>
+    <!-- ===== Magic Cursor Start ===== -->
+    <div id="magic-cursor">
+        <div id="ball"></div>
+    </div>
+    <!-- ===== Magic Cursor End ===== -->
+    <!-- ===== Loader Start ===== -->
+   
+    <!-- ===== Loader End ===== -->
+    <!-- ===== Main Start ===== -->
+    <main class="bronx-main photography-page">
+
+        <!-- ===== Popup Menu Start ===== -->
+        <div class="popup-menu-wrap">
+            <div class="popup-menu-header">
+                <div class="header-local-time-box">
+                    <a href="index.html"><img src="./assets/imgs/KA.png" alt="HTML tutorial" style="height:70px;"></a>
+                   
+                </div>
+
+                <div class="popup-menu-close-btn">
+                    <div class="icon">
+                        <svg width="24px" height="24px" stroke-width="1.5" viewBox="0 0 24 24" fill="none"
+                             xmlns="http://www.w3.org/2000/svg" color="rgba(214, 214, 215, 0.7)">
+                            <path d="M6 12h6m6 0h-6m0 0V6m0 6v6" stroke="currentColor" stroke-linecap="round"
+                                  stroke-linejoin="round"></path>
+                        </svg>
+                    </div>
+                </div>
+
+                <div class="right text-right">
+                    <a href="Tel:+212638867874" class="theme-btn">APPELLEZ MOI</a>
+                </div>
+            </div>
+            <div class="popup-menu">
+                <nav>
+                    <ul>
+                        <li>
+                            <a href="index.html">
+                                <span class="count">(1)</span>
+                                <span>Home</span>
+                                <span>Home</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="CV.html">
+                                <span class="count">(2)</span>
+                                <span>CURRICULUM VITÆ</span>
+                                <span>CURRICULUM VITÆ</span>
+                            </a>
+                        </li>
+                         <li>
+                            <a href="portfolio.html">
+                                <span class="count">(3)</span>
+                                <span>PORTFOLIO 
+                                      <!--EMO EYSES LOVE SVG-->
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-emoji-heart-eyes-fill" viewBox="0 0 16 16">
+                                    <path d="M8 0a8 8 0 1 0 0 16A8 8 0 0 0 8 0M4.756 4.566c.763-1.424 4.02-.12.952 3.434-4.496-1.596-2.35-4.298-.952-3.434m6.559 5.448a.5.5 0 0 1 .548.736A4.5 4.5 0 0 1 7.965 13a4.5 4.5 0 0 1-3.898-2.25.5.5 0 0 1 .548-.736h.005l.017.005.067.015.252.055c.215.046.515.108.857.169.693.124 1.522.242 2.152.242s1.46-.118 2.152-.242a27 27 0 0 0 1.109-.224l.067-.015.017-.004.005-.002zm-.07-5.448c1.397-.864 3.543 1.838-.953 3.434-3.067-3.554.19-4.858.952-3.434z"/>
+                                  </svg>
+                                 <!--HOUSE SVG-->
+                                 <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-house-heart-fill" viewBox="0 0 16 16">
+                                    <path d="M7.293 1.5a1 1 0 0 1 1.414 0L11 3.793V2.5a.5.5 0 0 1 .5-.5h1a.5.5 0 0 1 .5.5v3.293l2.354 2.353a.5.5 0 0 1-.708.707L8 2.207 1.354 8.853a.5.5 0 1 1-.708-.707z"/>
+                                    <path d="m14 9.293-6-6-6 6V13.5A1.5 1.5 0 0 0 3.5 15h9a1.5 1.5 0 0 0 1.5-1.5zm-6-.811c1.664-1.673 5.825 1.254 0 5.018-5.825-3.764-1.664-6.691 0-5.018"/>
+                                  </svg>
+<!--PALLETTE SVG-->
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-palette" viewBox="0 0 16 16">
+    <path d="M8 5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3m4 3a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3M5.5 7a1.5 1.5 0 1 1-3 0 1.5 1.5 0 0 1 3 0m.5 6a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3"/>
+    <path d="M16 8c0 3.15-1.866 2.585-3.567 2.07C11.42 9.763 10.465 9.473 10 10c-.603.683-.475 1.819-.351 2.92C9.826 14.495 9.996 16 8 16a8 8 0 1 1 8-8m-8 7c.611 0 .654-.171.655-.176.078-.146.124-.464.07-1.119-.014-.168-.037-.37-.061-.591-.052-.464-.112-1.005-.118-1.462-.01-.707.083-1.61.704-2.314.369-.417.845-.578 1.272-.618.404-.038.812.026 1.16.104.343.077.702.186 1.025.284l.028.008c.346.105.658.199.953.266.653.148.904.083.991.024C14.717 9.38 15 9.161 15 8a7 7 0 1 0-7 7"/>
+  </svg>
+                                </span>
+                                <span>PORTFOLIO 
+                                    <!--EMO EYSES LOVE SVG-->
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-emoji-heart-eyes-fill" viewBox="0 0 16 16">
+                                    <path d="M8 0a8 8 0 1 0 0 16A8 8 0 0 0 8 0M4.756 4.566c.763-1.424 4.02-.12.952 3.434-4.496-1.596-2.35-4.298-.952-3.434m6.559 5.448a.5.5 0 0 1 .548.736A4.5 4.5 0 0 1 7.965 13a4.5 4.5 0 0 1-3.898-2.25.5.5 0 0 1 .548-.736h.005l.017.005.067.015.252.055c.215.046.515.108.857.169.693.124 1.522.242 2.152.242s1.46-.118 2.152-.242a27 27 0 0 0 1.109-.224l.067-.015.017-.004.005-.002zm-.07-5.448c1.397-.864 3.543 1.838-.953 3.434-3.067-3.554.19-4.858.952-3.434z"/>
+                                  </svg>
+                                   <!--HOUSE SVG-->
+                                 <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-house-heart-fill" viewBox="0 0 16 16">
+                                    <path d="M7.293 1.5a1 1 0 0 1 1.414 0L11 3.793V2.5a.5.5 0 0 1 .5-.5h1a.5.5 0 0 1 .5.5v3.293l2.354 2.353a.5.5 0 0 1-.708.707L8 2.207 1.354 8.853a.5.5 0 1 1-.708-.707z"/>
+                                    <path d="m14 9.293-6-6-6 6V13.5A1.5 1.5 0 0 0 3.5 15h9a1.5 1.5 0 0 0 1.5-1.5zm-6-.811c1.664-1.673 5.825 1.254 0 5.018-5.825-3.764-1.664-6.691 0-5.018"/>
+                                  </svg>
+                                 <!--PALLETTE SVG-->
+                                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-palette" viewBox="0 0 16 16">
+                                    <path d="M8 5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3m4 3a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3M5.5 7a1.5 1.5 0 1 1-3 0 1.5 1.5 0 0 1 3 0m.5 6a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3"/>
+                                    <path d="M16 8c0 3.15-1.866 2.585-3.567 2.07C11.42 9.763 10.465 9.473 10 10c-.603.683-.475 1.819-.351 2.92C9.826 14.495 9.996 16 8 16a8 8 0 1 1 8-8m-8 7c.611 0 .654-.171.655-.176.078-.146.124-.464.07-1.119-.014-.168-.037-.37-.061-.591-.052-.464-.112-1.005-.118-1.462-.01-.707.083-1.61.704-2.314.369-.417.845-.578 1.272-.618.404-.038.812.026 1.16.104.343.077.702.186 1.025.284l.028.008c.346.105.658.199.953.266.653.148.904.083.991.024C14.717 9.38 15 9.161 15 8a7 7 0 1 0-7 7"/>
+                                  </svg>
+
+                                </span>
+                            </a>
+                        </li>
+                        <li class="active">
+                            <a href="Services.html">
+                                <span class="count">(4)</span>
+                                <span>Services</span>
+                                <span>Services</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="contact.html">
+                                <span class="count">(5)</span>
+                                <span>Contact 
+<!--CHARIOT MARKET SVG-->
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-cart3" viewBox="0 0 16 16">
+                                    <path d="M0 1.5A.5.5 0 0 1 .5 1H2a.5.5 0 0 1 .485.379L2.89 3H14.5a.5.5 0 0 1 .49.598l-1 5a.5.5 0 0 1-.465.401l-9.397.472L4.415 11H13a.5.5 0 0 1 0 1H4a.5.5 0 0 1-.491-.408L2.01 3.607 1.61 2H.5a.5.5 0 0 1-.5-.5M3.102 4l.84 4.479 9.144-.459L13.89 4zM5 12a2 2 0 1 0 0 4 2 2 0 0 0 0-4m7 0a2 2 0 1 0 0 4 2 2 0 0 0 0-4m-7 1a1 1 0 1 1 0 2 1 1 0 0 1 0-2m7 0a1 1 0 1 1 0 2 1 1 0 0 1 0-2"/>
+                                  </svg></i>
+                                <!--LAND IS HERE SVG-->
+                                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-geo-fill" viewBox="0 0 16 16">
+                                    <path fill-rule="evenodd" d="M4 4a4 4 0 1 1 4.5 3.969V13.5a.5.5 0 0 1-1 0V7.97A4 4 0 0 1 4 3.999zm2.493 8.574a.5.5 0 0 1-.411.575c-.712.118-1.28.295-1.655.493a1.3 1.3 0 0 0-.37.265.3.3 0 0 0-.057.09V14l.002.008.016.033a.6.6 0 0 0 .145.15c.165.13.435.27.813.395.751.25 1.82.414 3.024.414s2.273-.163 3.024-.414c.378-.126.648-.265.813-.395a.6.6 0 0 0 .146-.15l.015-.033L12 14v-.004a.3.3 0 0 0-.057-.09 1.3 1.3 0 0 0-.37-.264c-.376-.198-.943-.375-1.655-.493a.5.5 0 1 1 .164-.986c.77.127 1.452.328 1.957.594C12.5 13 13 13.4 13 14c0 .426-.26.752-.544.977-.29.228-.68.413-1.116.558-.878.293-2.059.465-3.34.465s-2.462-.172-3.34-.465c-.436-.145-.826-.33-1.116-.558C3.26 14.752 3 14.426 3 14c0-.599.5-1 .961-1.243.505-.266 1.187-.467 1.957-.594a.5.5 0 0 1 .575.411"/>
+                                  </svg>
+                                </span>
+                                <span>Contact 
+<!--CHARIOT MARKET SVG-->
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-cart3" viewBox="0 0 16 16">
+                                    <path d="M0 1.5A.5.5 0 0 1 .5 1H2a.5.5 0 0 1 .485.379L2.89 3H14.5a.5.5 0 0 1 .49.598l-1 5a.5.5 0 0 1-.465.401l-9.397.472L4.415 11H13a.5.5 0 0 1 0 1H4a.5.5 0 0 1-.491-.408L2.01 3.607 1.61 2H.5a.5.5 0 0 1-.5-.5M3.102 4l.84 4.479 9.144-.459L13.89 4zM5 12a2 2 0 1 0 0 4 2 2 0 0 0 0-4m7 0a2 2 0 1 0 0 4 2 2 0 0 0 0-4m-7 1a1 1 0 1 1 0 2 1 1 0 0 1 0-2m7 0a1 1 0 1 1 0 2 1 1 0 0 1 0-2"/>
+                                  </svg>
+                                <!--LAND IS HERE SVG-->
+                                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-geo-fill" viewBox="0 0 16 16">
+                                    <path fill-rule="evenodd" d="M4 4a4 4 0 1 1 4.5 3.969V13.5a.5.5 0 0 1-1 0V7.97A4 4 0 0 1 4 3.999zm2.493 8.574a.5.5 0 0 1-.411.575c-.712.118-1.28.295-1.655.493a1.3 1.3 0 0 0-.37.265.3.3 0 0 0-.057.09V14l.002.008.016.033a.6.6 0 0 0 .145.15c.165.13.435.27.813.395.751.25 1.82.414 3.024.414s2.273-.163 3.024-.414c.378-.126.648-.265.813-.395a.6.6 0 0 0 .146-.15l.015-.033L12 14v-.004a.3.3 0 0 0-.057-.09 1.3 1.3 0 0 0-.37-.264c-.376-.198-.943-.375-1.655-.493a.5.5 0 1 1 .164-.986c.77.127 1.452.328 1.957.594C12.5 13 13 13.4 13 14c0 .426-.26.752-.544.977-.29.228-.68.413-1.116.558-.878.293-2.059.465-3.34.465s-2.462-.172-3.34-.465c-.436-.145-.826-.33-1.116-.558C3.26 14.752 3 14.426 3 14c0-.599.5-1 .961-1.243.505-.266 1.187-.467 1.957-.594a.5.5 0 0 1 .575.411"/>
+                                  </svg>
+                                </span>
+                            </a>
+                        </li>
+                    </ul>
+                </nav>
+            </div>
+            <div class="popup-menu-footer">
+                <div class="copyright">
+                     <p>&copy;Made with <i class="fa fa-heart" style="font-size:21px;color:red"></i> by Abdeladim KOUAOURI</p>
+
+                     <ul class="social-links">
+                                
+                        <li>
+                            <a href="https://www.instagram.com/smcf_design/" target="INSTA">
+                                <img src="./assets/imgs/instagram.svg" alt="insta" style="height:30px; width:30px; " />
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://wa.me/message/TXMDW2D37EVRA1" target="WHATSAPP">
+                                <img src="./assets/imgs/whatsapp.svg" alt="insta" style="height:30px; width:30px; " />
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://www.behance.net/kouaouri" target="BEHANCE">
+                                <img src="./assets/imgs/behance.svg" alt="insta" style="height:30px; width:30px; "/>
+                                
+                            </a>
+                        </li>
+                    </ul>
+
+                </div>
+            </div>
+        </div>
+        <!-- ===== Popup Menu End ===== -->
+        <!-- ===== Smooth Scroll Start ===== -->
+        <div id="smooth-wrapper">
+            <div id="smooth-content">
+
+                <!-- ===== Hero Section Start ===== -->
+                <section class="hero-sec hero-sec3">
+
+                    <!-- ===== Header Start ===== -->
+                   <header class="header-wrap scroll-animation" data-animation="slide_up">
+                    <div class="custom-row">
+
+                        <!-- ===== Local Time ===== -->
+                    <div class="header-local-time-box">
+                        <a href="index.html" ><img src="./assets/imgs/KA.png" alt="HTML tutorial" style="height:70px;"></a>
+                       
+                    </div>
+
+                    <!-- ===== Humberg Menu ===== -->
+                    <div class="header-middle">
+                        <a href="Tel:+212638867874">
+                            <svg  xmlns="http://www.w3.org/2000/svg" width="35" height="35" fill="currentColor" class="bi bi-phone-vibrate" 
+                            viewBox="0 0 16 16">
+                            <path d="M10 3a1 1 0 0 1 1 1v8a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1zM6 2a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h4a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2z"/>
+                            <path d="M8 12a1 1 0 1 0 0-2 1 1 0 0 0 0 2M1.599 4.058a.5.5 0 0 1 .208.676A7 7 0 0 0 1 8c0 1.18.292 2.292.807 3.266a.5.5 0 0 1-.884.468A8 8 0 0 1 0 8c0-1.347.334-2.619.923-3.734a.5.5 0 0 1 .676-.208m12.802 0a.5.5 0 0 1 .676.208A8 8 0 0 1 16 8a8 8 0 0 1-.923 3.734.5.5 0 0 1-.884-.468A7 7 0 0 0 15 8c0-1.18-.292-2.292-.807-3.266a.5.5 0 0 1 .208-.676M3.057 5.534a.5.5 0 0 1 .284.648A5 5 0 0 0 3 8c0 .642.12 1.255.34 1.818a.5.5 0 1 1-.93.364A6 6 0 0 1 2 8c0-.769.145-1.505.41-2.182a.5.5 0 0 1 .647-.284m9.886 0a.5.5 0 0 1 .648.284C13.855 6.495 14 7.231 14 8s-.145 1.505-.41 2.182a.5.5 0 0 1-.93-.364C12.88 9.255 13 8.642 13 8s-.12-1.255-.34-1.818a.5.5 0 0 1 .283-.648"/>
+                          </svg></a>
+                            
+                    </div>
+                                
+
+                    <!-- ===== Header Contact Button ===== -->
+                    <div class="header-right" >
+                   
+                        <a href="" class="theme-btn" style="max-height:40px;" >Plan du site</a>
+                    </div>
+
+                    </div>
+                </header>
+                <!-- ===== Header End ===== -->
+<!-- ===== Hero Section Content Start ===== -->
+<div class="hero-sec-content">
+                        
+    <span class="available-status">
+       AK BLOG
+    </span>
+
+    <h1>
+        <span><span class="timeline-anim scroll-animation" data-animation="slide_down">BIM MODELING</span></span>
+        <span><span class="timeline-anim scroll-animation" data-animation="slide_down">BIM MANAGEMENT</span></span>
+    </h1>
+</div>
+<!-- ===== Hero Section Content End ===== -->
+
+
+<!-- ===== Hero Footer Start ===== -->
+<div class="hero-footer-wrap scroll-from-bottom">
+    <p>BASED IN CASABLANCA, MOROCCO</p>
+    <div class="hero-footer-right">
+        <a href="#" class="link-with-line">3D & GRAPHIC DESIGNER</a>
+        <p>+ WEB DESIGNER</p>
+    </div>
+</div>
+<!-- ===== Hero Footer End ===== -->
+
+                </section>
+                <!-- ===== Hero Section End ===== -->
+
+ <!--slider start-->
+ <div class="contact-img" style="border-radius: 10px; max-height: 380px;">
+                      
+    <div class="slider-container">
+        <div class="slider3d">
+            <div class="slide"><img src="./assets/imgs/photography-41.webp" alt="Photo 1"></div>
+            <div class="slide"><img src="./assets/imgs/photography-42.webp" alt="Photo 2"></div>
+            <div class="slide"><img src="./assets/imgs/photography-43.webp" alt="Photo 3"></div>
+            <div class="slide"><img src="./assets/imgs/photography-44.webp" alt="Photo 4"></div>
+            <div class="slide"><img src="./assets/imgs/photography-45.webp" alt="Photo 5"></div>
+            <div class="slide"><img src="./assets/imgs/photography-46.webp" alt="Photo 6"></div>
+            <div class="slide"><img src="./assets/imgs/photography-47.webp" alt="Photo 7"></div>
+            <div class="slide"><img src="./assets/imgs/photography-48.webp" alt="Photo 8"></div>
+            <div class="slide"><img src="./assets/imgs/photography-49.webp" alt="Photo 9"></div>
+            <div class="slide"><img src="./assets/imgs/photography-50.webp" alt="Photo 50"></div>
+            <div class="slide"><img src="./assets/imgs/photography-51.webp" alt="Photo 55"></div>
+            <div class="slide"><img src="./assets/imgs/photography-52.webp" alt="Photo 52"></div>
+            <div class="slide"><img src="./assets/imgs/photography-53.webp" alt="Photo 53"></div>
+            <div class="slide"><img src="./assets/imgs/photography-54.webp" alt="Photo 54"></div>
+            <div class="slide"><img src="./assets/imgs/photography-55.webp" alt="Photo 55"></div>
+            <div class="slide"><img src="./assets/imgs/photography-61.webp" alt="Photo 56"></div>
+            <div class="slide"><img src="./assets/imgs/photography-57.webp" alt="Photo 57"></div>
+            <div class="slide"><img src="./assets/imgs/photography-58.webp" alt="Photo 58"></div>
+            <div class="slide"><img src="./assets/imgs/photography-59.webp" alt="Photo 59"></div>
+            <div class="slide"><img src="./assets/imgs/photography-20.webp" alt="Photo 20"></div>
+            <div class="slide"><img src="./assets/imgs/photography-25.webp" alt="Photo 25"></div>
+            <div class="slide"><img src="./assets/imgs/photography-22.webp" alt="Photo 22"></div>
+            <div class="slide"><img src="./assets/imgs/photography-63.webp" alt="Photo 23"></div>
+            <div class="slide"><img src="./assets/imgs/photography-24.webp" alt="Photo 24"></div>
+            <div class="slide"><img src="./assets/imgs/photography-25.webp" alt="Photo 25"></div>
+            <div class="slide"><img src="./assets/imgs/photography-26.webp" alt="Photo 26"></div>
+            <div class="slide"><img src="./assets/imgs/photography-27.webp" alt="Photo 27"></div>
+            <div class="slide"><img src="./assets/imgs/photography-28.webp" alt="Photo 28"></div>
+            <div class="slide"><img src="./assets/imgs/photography-29.webp" alt="Photo 29"></div>
+            <div class="slide"><img src="./assets/imgs/photography-30.webp" alt="Photo 30"></div>
+            <div class="slide"><img src="./assets/imgs/photography-31.webp" alt="Photo 31"></div>
+            <div class="slide"><img src="./assets/imgs/photography-62.webp" alt="Photo 32"></div>
+            <div class="slide"><img src="./assets/imgs/photography-33.webp" alt="Photo 33"></div>
+            <div class="slide"><img src="./assets/imgs/photography-34.webp" alt="Photo 34"></div>
+            <div class="slide"><img src="./assets/imgs/photography-35.webp" alt="Photo 35"></div>
+            <div class="slide"><img src="./assets/imgs/photography-60.webp" alt="Photo 36"></div>
+            <div class="slide"><img src="./assets/imgs/photography-37.webp" alt="Photo 37"></div>
+            <div class="slide"><img src="./assets/imgs/photography-38.webp" alt="Photo 38"></div>
+            <div class="slide"><img src="./assets/imgs/photography-39.webp" alt="Photo 39"></div>
+            <div class="slide"><img src="./assets/imgs/photography-40.webp" alt="Photo 40"></div>
+        </div>
+    </div>
+
+
+<!--slider end-->
+
+</div>
+
+<!--###################################################################################################################################-->                
+
+<!--PUT THE TOPIC HERE-->                
+
+<div class="container">
+    <h1>Introduction au BIM Modeling</h1>
+    <div class="button-container">
+        <p>Le Building Information Modeling (BIM) est un processus de création et de gestion des informations d'un bâtiment tout au long de son cycle de vie. Ce processus est devenu essentiel dans l'industrie de la construction moderne pour sa capacité à centraliser les informations et à faciliter la coordination entre toutes les parties prenantes.</p>
+        <img src="https://www.pexels.com/photo/architecture-1838556/" alt="Image BIM gratuite">
+    
+      </div>
+</div>
+    <!--###################################################################################################################################--> 
+    <!-- ===== Footer Start ===== -->
+    <footer class="footer-area">
+        <div class="section-header2">
+            <h3 class="title sticky-statement2 scroll-animation" data-animation="slide_and_scale">
+                <span class="transform-anim"><span class="timeline-anim scroll-animation" data-animation="slide_down">MORE </span></span>
+                <span class="transform-anim"><span class="timeline-anim scroll-animation" data-animation="slide_down">TO EXPLORE
+                    <!--HEART BULL-->
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-chat-heart-fill" viewBox="0 0 16 16">
+                        <path d="M8 15c4.418 0 8-3.134 8-7s-3.582-7-8-7-8 3.134-8 7c0 1.76.743 3.37 1.97 4.6-.097 1.016-.417 2.13-.771 2.966-.079.186.074.394.273.362 2.256-.37 3.597-.938 4.18-1.234A9 9 0 0 0 8 15m0-9.007c1.664-1.711 5.825 1.283 0 5.132-5.825-3.85-1.664-6.843 0-5.132"/>
+                      </svg>
+
+                </span></span>
+            </h3>
+        </div>
+
+        <div class="copyright">
+             <p>&copy;Made with <i class="fa fa-heart" style="font-size:21px;color:red"></i> by Abdeladim KOUAOURI</p>
+            <div class="right">
+                <a href="#" id="back-to-top">GO BACK TO TOP</a>
+            </div>
+        </div>
+    </footer>
+    <!-- ===== Footer End ===== -->
+
+
+</div>
+</div>
+<!-- ===== Smooth Scroll End ===== -->
+
+
+
+</main>
+<!-- ===== Main End ===== -->
+<!-- ===== Scripts ===== -->
+
+<script src="./assets/js/jquery.js"></script>
+<script src="./assets/js/bootstrap.bundle.min.js"></script>
+<script src="./assets/js/gsap.min.js"></script>
+<script src="./assets/js/ScrollTrigger.min.js"></script>
+<script src="./assets/js/ScrollToPlugin.min.js"></script>
+
+<script src="./assets/js/ScrollSmoother.min.js"></script>
+<script src="./assets/js/SplitText.min.js"></script>
+<script src="./assets/js/jarallax.js"></script>
+<script src="./assets/js/jarallax-element.min.js"></script>
+<script src="./assets/js/main.js"></script>
+<script src="./assets/js/themescroll.js"></script>
+<script src="./assets/js/Script-morph.js"></script>
+<script src="./assets/js/Script-slider.js"></script>
+
+
+<!-- ===== Scripts FOR SLIDER===== -->
+
+
+<script>
+document.addEventListener('DOMContentLoaded', (event) => {
+const slides = document.querySelectorAll('.slide');
+slides.forEach((slide, index) => {
+    slide.addEventListener('mouseenter', () => {
+        const currentIndex = index;
+        const prevIndex = index > 0 ? index - 1 : slides.length - 1;
+        const nextIndex = index < slides.length - 1 ? index + 1 : 0;
+
+        slides[prevIndex].style.height = '375px'; // Augmentation de la hauteur du slide précédent
+        slides[prevIndex].style.borderRadius = '10px'; // Maintien du border-radius du slide précédent
+
+        slides[nextIndex].style.height = '375px'; // Augmentation de la hauteur du slide suivant
+        slides[nextIndex].style.borderRadius = '10px'; // Maintien du border-radius du slide suivant
+    });
+
+    slide.addEventListener('mouseleave', () => {
+        const currentIndex = index;
+        const prevIndex = index > 0 ? index - 1 : slides.length - 1;
+        const nextIndex = index < slides.length - 1 ? index + 1 : 0;
+
+        slides[prevIndex].style.height = '350px'; // Réinitialisation de la hauteur du slide précédent
+        slides[prevIndex].style.borderRadius = '10px'; // Maintien du border-radius du slide précédent
+
+        slides[nextIndex].style.height = '350px'; // Réinitialisation de la hauteur du slide suivant
+        slides[nextIndex].style.borderRadius = '10px'; // Maintien du border-radius du slide suivant
+    });
+});
+});
+</script>
+<script ></script><script  src="./script.js"></script>
+<script  src="./script3d.js"></script>
+<script  >
+/* slider services*/
+let currentIndex = 0;
+
+const slider = document.querySelector('.ronaldo-slider');
+const slides = document.querySelectorAll('.ronaldo-slide');
+
+function autoSlide() {
+currentIndex++;
+if (currentIndex >= slides.length) {
+currentIndex = 0;
+}
+slider.style.transform = `translateX(-${currentIndex * 100}%)`;
+}
+
+setInterval(autoSlide, 3000); // Change slide every 3 seconds
+
+
+</script>
+</body>
+
+</html>  

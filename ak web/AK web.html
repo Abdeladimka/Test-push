@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <!-- Required meta tags -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.0.0/dist/css/bootstrap.min.css" integrity="sha384-Gn5384xqQ1aoWXA+058RXPxPg6fy4IWvTNh0E263XmFcJlSAwiGgFAW/dAiS6JXm" crossorigin="anonymous">
+
+    <title>AK WEB</title>
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #000;
+      color: #fff;
+      text-align: center;
+      overflow-x: hidden;
+    }
+
+    .hero {
+      background: linear-gradient(to right, #111, #222);
+      padding: 100px 20px;
+      font-size: 24px;
+      animation: fadeIn 2s ease-in-out;
+    }
+
+    .hero h1 {
+      font-size: 50px;
+      font-weight: bold;
+      margin-bottom: 20px;
+    }
+
+    .hero button, .call-to-action button {
+      background: #0a84ff;
+      color: white;
+      border: none;
+      padding: 15px 40px;
+      font-size: 18px;
+      border-radius: 50px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .hero button:hover, .call-to-action button:hover {
+      background: #0071e3;
+    }
+
+    .portfolio, .process-slider, .call-to-action {
+      padding: 100px 20px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .gallery img {
+      width: 30%;
+      margin: 20px;
+      border-radius: 20px;
+      box-shadow: 0 10px 20px rgba(255, 255, 255, 0.1);
+      transition: transform 0.5s ease;
+    }
+
+    .gallery img:hover {
+      transform: scale(1.05);
+    }
+
+    .process-slider {
+      max-width: 100%;
+      overflow: hidden;
+    }
+    .call-to-action {
+      background: linear-gradient(to right, #222, #111);
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(-20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="hero">
+    <h1>Transformez votre vision en réalité</h1>
+    <p>Des sites web d'exception, conçus avec élégance et performance.</p>
+    <button onclick="location.href='#contact'">Commencez dès maintenant</button>
+  </div>
+
+  <div class="portfolio">
+    <h2>Nos Projets</h2>
+    <div class="gallery">
+      <img src="project1.jpg" alt="Projet 1">
+      <img src="project2.jpg" alt="Projet 2">
+      <img src="project3.jpg" alt="Projet 3">
+    </div>
+  </div>
+
+  <!--div class="process-slider">
+    <h2>Notre Processus</h2>
+    <div class="slider-wrapper" id="sliderWrapper">
+      <button class="slider-button prev-button" onclick="changeSlide(-1)">&#10094;</button>
+      <div class="slider" id="slider">
+        <div class="slide">Analyse et stratégie</div>
+        <div class="slide">Conception UI/UX</div>
+        <div class="slide">Développement et intégration</div>
+        <div class="slide">Tests et optimisation</div>
+        <div class="slide">Lancement et suivi</div>
+      </div>
+      <button class="slider-button next-button" onclick="changeSlide(1)">&#10095;</button>
+    </div>
+  </div-->
+  <!--slider test start-->
+  <div id="carouselExampleControls" class="carousel slide" data-ride="carousel">
+    <div class="carousel-inner">
+      <div class="carousel-item active">
+        <img class="d-block w-100" src="img\1.jpg" alt="First slide">
+      </div>
+      <div class="carousel-item">
+        <img class="d-block w-100" src="img\2.jpg" alt="Second slide">
+      </div>
+      <div class="carousel-item">
+        <img class="d-block w-100" src="img\3.jpg" alt="Third slide">
+      </div>
+      <div class="carousel-item">
+        <img class="d-block w-100" src="img\4.jpg" alt="fourth slide">
+      </div>
+      <div class="carousel-item">
+        <img class="d-block w-100" src="img\5.jpg" alt="fifth slide">
+      </div>
+    </div>
+    <a class="carousel-control-prev" href="#carouselExampleControls" role="button" data-slide="prev">
+      <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+      <span class="sr-only">Previous</span>
+    </a>
+    <a class="carousel-control-next" href="#carouselExampleControls" role="button" data-slide="next">
+      <span class="carousel-control-next-icon" aria-hidden="true"></span>
+      <span class="sr-only">Next</span>
+    </a>
+  </div>
+ <!--slider test end-->
+  <div class="call-to-action" id="contact">
+    <h2>Prêt à créer votre site web ?</h2>
+    <button onclick="location.href='mailto:contact@votresite.com'">Contactez-nous</button>
+  </div>
+    <script src="https://code.jquery.com/jquery-3.2.1.slim.min.js" integrity="sha384-KJ3o2DKtIkvYIK3UENzmM7KCkRr/rE9/Qpg6aAZGJwFDMVNA/GpGFF93hXpG5KkN" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.12.9/dist/umd/popper.min.js" integrity="sha384-ApNbgh9B+Y1QKtv3Rn7W3mgPxhU9K/ScQsAP7hUibX39j7fakFPskvXusvfa0b4Q" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.0.0/dist/js/bootstrap.min.js" integrity="sha384-JZR6Spejh4U02d8jOt6vLEHfe/JQGiRRSQQxSfFWpi1MquVdAyjUar5+76PVCmYl" crossorigin="anonymous"></script>
+</body>
+</html>

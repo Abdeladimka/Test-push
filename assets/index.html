@@ -1,0 +1,1975 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!-- ===== Meta ===== -->
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- ===== Favicon ===== -->
+    <link rel="icon" type="image/x-icon" href="./assets/imgs/favicon.webp">
+
+    <!-- ===== Title ===== -->
+    <title>Abdeladim Kouaouri-  Portfolio</title>
+
+    <!-- ===== LineAwesome ===== -->
+    <link rel="stylesheet"
+          href="https://maxst.icons8.com/vue-static/landings/line-awesome/line-awesome/1.3.0/css/line-awesome.min.css" />
+
+
+    <!-- ===== Fonts ===== -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin=crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400..700;1,400..700&family=Inter+Tight:ital,wght@0,100..900;1,100..900&display=swap"
+          rel="stylesheet" />
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css" />
+    <!-- ===== Stylesheet ===== -->
+    <link rel="stylesheet" href="./assets/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="./assets/css/style.css" />
+    <link rel="stylesheet" href="./assets/css/responsive.css" />
+    
+     <!--======== Slider links =========-->
+     <link rel="stylesheet" href="./style3d.css">
+     <link rel="stylesheet" href="./styleUN.css">
+
+       <style>
+
+
+        .slider-container {
+            width: 100%;
+            overflow: hidden;
+            position: relative;
+        }
+
+        .slider3d {
+            display: flex;
+            width: calc(40 * 250px); /* 40 images * 250px */
+            animation: slide 60s infinite linear; /* Réduire la vitesse à 60s */
+        }
+
+        .slide {
+            flex: 0 0 250px; /* Largeur maximale de 250px */
+            height: 350px; /* Hauteur normale */
+            margin: 0 10px; /* Réduire l'espacement entre les slides */
+            transition: transform 0.5s ease, z-index 0.5s, height 0.5s ease, border-radius 0.5s ease;
+            position: relative;
+            z-index: 1;
+            border-radius: 10px; /* Border-radius par défaut */
+            overflow: hidden;
+        }
+
+        .slide img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+
+        @keyframes slide {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(calc(-250px * 40)); } /* Défilement total de 40 slides */
+        }
+
+        .slide:hover {
+            height: 375px; /* Hauteur augmentée au survol */
+            border-radius: 10px; /* Maintien du border-radius au survol */
+        }
+        @media only screen and (max-width: 400px) {
+            /* ===== # Hero ===== */
+.hero-sec {
+ 
+    z-index: 1;
+   
+    min-height: 600px;
+}
+
+
+
+.hero-footer-wrap {
+ height:30px;
+ margin-top:10px;
+}
+.hero-sec .hero-footer-wrap .hero-footer-right a,
+.hero-sec .hero-footer-wrap p {
+    padding-top: 2opx;
+  
+}
+
+/* Hero sec 2 */
+.hero-sec2 {
+    height: 76vh;
+}
+
+.hero-sec2 .hero-sec-content {
+    padding-bottom: 10px;
+}
+/* Hero sec 3 */
+.hero-sec3 {
+    height: auto;
+    margin-bottom: 30px;
+    display: flex;
+    margin-top: 10px;
+}
+
+
+/* ===== # Header ===== */
+.header-wrap {
+    padding: 34px 40px;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.16);
+    width: 100%;
+}
+
+        }
+    </style>
+</head>
+
+<body>
+    <!-- ===== Magic Cursor Start ===== -->
+    <div id="magic-cursor">
+        <div id="ball"></div>
+    </div>
+    <!-- ===== Magic Cursor End ===== -->
+    <!-- ===== Magic Cursor Start ===== -->
+    <div id="magic-cursor">
+        <div id="ball"></div>
+    </div>
+    <!-- ===== Magic Cursor End ===== -->
+
+
+    <!-- ===== Loader Start ===== -->
+    <div class="preloader-wrap">
+        
+    </div>
+    <!-- ===== Loader End ===== -->
+
+
+    <!-- ===== Main Start ===== -->
+    <main class="bronx-main home-page">
+
+        <!-- ===== Popup Menu Start ===== -->
+        <div class="popup-menu-wrap">
+            <div class="popup-menu-header">
+                <div class="header-local-time-box">
+                    <a href="index.html"><img src="./assets/imgs/KA.png" alt="AK LOGO" style="max-height:30px; margin-left: 40px;"></a>
+                   
+                </div>
+
+                <div class="popup-menu-close-btn">
+                    <div class="icon">
+                        <svg width="24px" height="24px" stroke-width="1.5" viewBox="0 0 24 24" fill="none"
+                             xmlns="http://www.w3.org/2000/svg" color="rgba(214, 214, 215, 0.7)">
+                            <path d="M6 12h6m6 0h-6m0 0V6m0 6v6" stroke="currentColor" stroke-linecap="round"
+                                  stroke-linejoin="round"></path>
+                        </svg>
+                    </div>
+                </div>
+
+                <div class="right text-right">
+                    <a href="Tel:+212638867874" class="theme-btn" style="background-color:#0582ca;">APPELLE MOI</a>
+                </div>
+            </div>
+            <div class="popup-menu">
+                <nav>
+                    <ul>
+                        <li>
+                            <a href="index.html">
+                                <span class="count">(1)</span>
+                                <span>Home</span>
+                                <span>Home</span>
+                            </a>
+                        </li>
+
+                         <li>
+                            <a href="portfolio.html">
+                                <span class="count">(2)</span>
+                                <span>PORTFOLIO 
+                                      <!--EMO EYSES LOVE SVG-->
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-emoji-heart-eyes-fill" viewBox="0 0 16 16">
+                                    <path d="M8 0a8 8 0 1 0 0 16A8 8 0 0 0 8 0M4.756 4.566c.763-1.424 4.02-.12.952 3.434-4.496-1.596-2.35-4.298-.952-3.434m6.559 5.448a.5.5 0 0 1 .548.736A4.5 4.5 0 0 1 7.965 13a4.5 4.5 0 0 1-3.898-2.25.5.5 0 0 1 .548-.736h.005l.017.005.067.015.252.055c.215.046.515.108.857.169.693.124 1.522.242 2.152.242s1.46-.118 2.152-.242a27 27 0 0 0 1.109-.224l.067-.015.017-.004.005-.002zm-.07-5.448c1.397-.864 3.543 1.838-.953 3.434-3.067-3.554.19-4.858.952-3.434z"/>
+                                  </svg>
+                                 <!--HOUSE SVG-->
+                                 <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-house-heart-fill" viewBox="0 0 16 16">
+                                    <path d="M7.293 1.5a1 1 0 0 1 1.414 0L11 3.793V2.5a.5.5 0 0 1 .5-.5h1a.5.5 0 0 1 .5.5v3.293l2.354 2.353a.5.5 0 0 1-.708.707L8 2.207 1.354 8.853a.5.5 0 1 1-.708-.707z"/>
+                                    <path d="m14 9.293-6-6-6 6V13.5A1.5 1.5 0 0 0 3.5 15h9a1.5 1.5 0 0 0 1.5-1.5zm-6-.811c1.664-1.673 5.825 1.254 0 5.018-5.825-3.764-1.664-6.691 0-5.018"/>
+                                  </svg>
+<!--PALLETTE SVG-->
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-palette" viewBox="0 0 16 16">
+    <path d="M8 5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3m4 3a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3M5.5 7a1.5 1.5 0 1 1-3 0 1.5 1.5 0 0 1 3 0m.5 6a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3"/>
+    <path d="M16 8c0 3.15-1.866 2.585-3.567 2.07C11.42 9.763 10.465 9.473 10 10c-.603.683-.475 1.819-.351 2.92C9.826 14.495 9.996 16 8 16a8 8 0 1 1 8-8m-8 7c.611 0 .654-.171.655-.176.078-.146.124-.464.07-1.119-.014-.168-.037-.37-.061-.591-.052-.464-.112-1.005-.118-1.462-.01-.707.083-1.61.704-2.314.369-.417.845-.578 1.272-.618.404-.038.812.026 1.16.104.343.077.702.186 1.025.284l.028.008c.346.105.658.199.953.266.653.148.904.083.991.024C14.717 9.38 15 9.161 15 8a7 7 0 1 0-7 7"/>
+  </svg>
+                                </span>
+                                <span>PORTFOLIO 
+                                    <!--EMO EYSES LOVE SVG-->
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-emoji-heart-eyes-fill" viewBox="0 0 16 16">
+                                    <path d="M8 0a8 8 0 1 0 0 16A8 8 0 0 0 8 0M4.756 4.566c.763-1.424 4.02-.12.952 3.434-4.496-1.596-2.35-4.298-.952-3.434m6.559 5.448a.5.5 0 0 1 .548.736A4.5 4.5 0 0 1 7.965 13a4.5 4.5 0 0 1-3.898-2.25.5.5 0 0 1 .548-.736h.005l.017.005.067.015.252.055c.215.046.515.108.857.169.693.124 1.522.242 2.152.242s1.46-.118 2.152-.242a27 27 0 0 0 1.109-.224l.067-.015.017-.004.005-.002zm-.07-5.448c1.397-.864 3.543 1.838-.953 3.434-3.067-3.554.19-4.858.952-3.434z"/>
+                                  </svg>
+                                   <!--HOUSE SVG-->
+                                 <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-house-heart-fill" viewBox="0 0 16 16">
+                                    <path d="M7.293 1.5a1 1 0 0 1 1.414 0L11 3.793V2.5a.5.5 0 0 1 .5-.5h1a.5.5 0 0 1 .5.5v3.293l2.354 2.353a.5.5 0 0 1-.708.707L8 2.207 1.354 8.853a.5.5 0 1 1-.708-.707z"/>
+                                    <path d="m14 9.293-6-6-6 6V13.5A1.5 1.5 0 0 0 3.5 15h9a1.5 1.5 0 0 0 1.5-1.5zm-6-.811c1.664-1.673 5.825 1.254 0 5.018-5.825-3.764-1.664-6.691 0-5.018"/>
+                                  </svg>
+                                 <!--PALLETTE SVG-->
+                                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-palette" viewBox="0 0 16 16">
+                                    <path d="M8 5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3m4 3a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3M5.5 7a1.5 1.5 0 1 1-3 0 1.5 1.5 0 0 1 3 0m.5 6a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3"/>
+                                    <path d="M16 8c0 3.15-1.866 2.585-3.567 2.07C11.42 9.763 10.465 9.473 10 10c-.603.683-.475 1.819-.351 2.92C9.826 14.495 9.996 16 8 16a8 8 0 1 1 8-8m-8 7c.611 0 .654-.171.655-.176.078-.146.124-.464.07-1.119-.014-.168-.037-.37-.061-.591-.052-.464-.112-1.005-.118-1.462-.01-.707.083-1.61.704-2.314.369-.417.845-.578 1.272-.618.404-.038.812.026 1.16.104.343.077.702.186 1.025.284l.028.008c.346.105.658.199.953.266.653.148.904.083.991.024C14.717 9.38 15 9.161 15 8a7 7 0 1 0-7 7"/>
+                                  </svg>
+
+                                </span>
+                            </a>
+                        </li>
+                        <li class="active">
+                            <a href="Services.html">
+                                <span class="count">(3)</span>
+                                <span>Services</span>
+                                <span>Services</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="contact.html">
+                                <span class="count">(4)</span>
+                                <span>Contact 
+<!--CHARIOT MARKET SVG-->
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-cart3" viewBox="0 0 16 16">
+                                    <path d="M0 1.5A.5.5 0 0 1 .5 1H2a.5.5 0 0 1 .485.379L2.89 3H14.5a.5.5 0 0 1 .49.598l-1 5a.5.5 0 0 1-.465.401l-9.397.472L4.415 11H13a.5.5 0 0 1 0 1H4a.5.5 0 0 1-.491-.408L2.01 3.607 1.61 2H.5a.5.5 0 0 1-.5-.5M3.102 4l.84 4.479 9.144-.459L13.89 4zM5 12a2 2 0 1 0 0 4 2 2 0 0 0 0-4m7 0a2 2 0 1 0 0 4 2 2 0 0 0 0-4m-7 1a1 1 0 1 1 0 2 1 1 0 0 1 0-2m7 0a1 1 0 1 1 0 2 1 1 0 0 1 0-2"/>
+                                  </svg></i>
+                                <!--LAND IS HERE SVG-->
+                                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-geo-fill" viewBox="0 0 16 16">
+                                    <path fill-rule="evenodd" d="M4 4a4 4 0 1 1 4.5 3.969V13.5a.5.5 0 0 1-1 0V7.97A4 4 0 0 1 4 3.999zm2.493 8.574a.5.5 0 0 1-.411.575c-.712.118-1.28.295-1.655.493a1.3 1.3 0 0 0-.37.265.3.3 0 0 0-.057.09V14l.002.008.016.033a.6.6 0 0 0 .145.15c.165.13.435.27.813.395.751.25 1.82.414 3.024.414s2.273-.163 3.024-.414c.378-.126.648-.265.813-.395a.6.6 0 0 0 .146-.15l.015-.033L12 14v-.004a.3.3 0 0 0-.057-.09 1.3 1.3 0 0 0-.37-.264c-.376-.198-.943-.375-1.655-.493a.5.5 0 1 1 .164-.986c.77.127 1.452.328 1.957.594C12.5 13 13 13.4 13 14c0 .426-.26.752-.544.977-.29.228-.68.413-1.116.558-.878.293-2.059.465-3.34.465s-2.462-.172-3.34-.465c-.436-.145-.826-.33-1.116-.558C3.26 14.752 3 14.426 3 14c0-.599.5-1 .961-1.243.505-.266 1.187-.467 1.957-.594a.5.5 0 0 1 .575.411"/>
+                                  </svg>
+                                </span>
+                                <span>Contact 
+<!--CHARIOT MARKET SVG-->
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-cart3" viewBox="0 0 16 16">
+                                    <path d="M0 1.5A.5.5 0 0 1 .5 1H2a.5.5 0 0 1 .485.379L2.89 3H14.5a.5.5 0 0 1 .49.598l-1 5a.5.5 0 0 1-.465.401l-9.397.472L4.415 11H13a.5.5 0 0 1 0 1H4a.5.5 0 0 1-.491-.408L2.01 3.607 1.61 2H.5a.5.5 0 0 1-.5-.5M3.102 4l.84 4.479 9.144-.459L13.89 4zM5 12a2 2 0 1 0 0 4 2 2 0 0 0 0-4m7 0a2 2 0 1 0 0 4 2 2 0 0 0 0-4m-7 1a1 1 0 1 1 0 2 1 1 0 0 1 0-2m7 0a1 1 0 1 1 0 2 1 1 0 0 1 0-2"/>
+                                  </svg>
+                                <!--LAND IS HERE SVG-->
+                                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-geo-fill" viewBox="0 0 16 16">
+                                    <path fill-rule="evenodd" d="M4 4a4 4 0 1 1 4.5 3.969V13.5a.5.5 0 0 1-1 0V7.97A4 4 0 0 1 4 3.999zm2.493 8.574a.5.5 0 0 1-.411.575c-.712.118-1.28.295-1.655.493a1.3 1.3 0 0 0-.37.265.3.3 0 0 0-.057.09V14l.002.008.016.033a.6.6 0 0 0 .145.15c.165.13.435.27.813.395.751.25 1.82.414 3.024.414s2.273-.163 3.024-.414c.378-.126.648-.265.813-.395a.6.6 0 0 0 .146-.15l.015-.033L12 14v-.004a.3.3 0 0 0-.057-.09 1.3 1.3 0 0 0-.37-.264c-.376-.198-.943-.375-1.655-.493a.5.5 0 1 1 .164-.986c.77.127 1.452.328 1.957.594C12.5 13 13 13.4 13 14c0 .426-.26.752-.544.977-.29.228-.68.413-1.116.558-.878.293-2.059.465-3.34.465s-2.462-.172-3.34-.465c-.436-.145-.826-.33-1.116-.558C3.26 14.752 3 14.426 3 14c0-.599.5-1 .961-1.243.505-.266 1.187-.467 1.957-.594a.5.5 0 0 1 .575.411"/>
+                                  </svg>
+                                </span>
+                            </a>
+                        </li>
+                    </ul>
+                </nav>
+            </div>
+            <div class="popup-menu-footer">
+                <div class="copyright">
+                     <p>&copy;Made with <i class="fa fa-heart" style="font-size:21px;color:red"></i> by Abdeladim KOUAOURI</p>
+
+                     <ul class="social-links">
+                                
+                        <li>
+                            <a href="https://www.instagram.com/smcf_design/" target="INSTA">
+                                <img src="./assets/imgs/instagram.svg" alt="insta" style="height:30px; width:30px; " />
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://wa.me/message/TXMDW2D37EVRA1" target="WHATSAPP">
+                                <img src="./assets/imgs/whatsapp.svg" alt="insta" style="height:30px; width:30px; " />
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://www.behance.net/kouaouri" target="BEHANCE">
+                                <img src="./assets/imgs/behance.svg" alt="insta" style="height:30px; width:30px; "/>
+                                
+                            </a>
+                        </li>
+                    </ul>
+
+                </div>
+            </div>
+        </div>
+        <!-- ===== Popup Menu End ===== -->
+         
+<!--test2----------------------------------------------------------------------------------------------------------------------->
+        <!-- ===== Smooth Scroll Start ===== -->
+        <div id="smooth-wrapper">
+            <div id="smooth-content">
+<!-- ===== slider start ===== -->
+<div class="hero-sec-content">
+    <div class="contact-img" style="border-radius: 100px 100px ; Min-height:100%; ">
+        <div class="hero-sec-content">
+           
+<!--===================================tryyyyyyyyyyyy=================================-->
+<!-- partial:index.partial.html -->
+<div class="slider" id="slider" style="--img-prev:url(https://lh3.googleusercontent.com/aC9nyW5dhaYFmWD8fcf8DApjpH08eHEkbCHqmUPHRQ5T3jK-QyNKZYVMehmrvyPdEA_KxWvgZ3_kyOOYOAv99Ow3UoKSvEloleVKGSfLOwOyDV3Q6Dwi1G-NYoa9-t_ofmmskE6BYnVIOnIz2HWlMcijzIEwvKAL_R4z63DaLgG0z_OcGiSQHunwGAPXrBQUv42ZXuIMODq4zxDHczSxJ72b0-_udtdQK3JuT2X8nXCwFoF7GxmOpzXS0H5f50DuCbXoXcx-O7bgBMCXZdMpTxB27-wdXeLmxpYUySXgjSN2NAKmK16DmGLYvw5tMlrqwb8h4MJEEbXjP1pjPxXsahb7UZseEGyn80uLjATANJvusyJWCtzkkxYXPz-yI1rDvfEJKe2eyA-5AvFlzFBSwBMASn8f7mXinUrXMMREkJQjoi89NfZ91G7253OEVQOqcWxddiYtcHCO5v6Pl3QfV2SUTWXgggscDSY2ezjSPpYERNTXnIM_aCyWmIG7ybrfqOB0eVYBAgynyuPVbjd4KuZWZq2Dfu33HX1RuPKglbOuZGD1QbpJnruvUVkAmjDXI40ENN7X=w1600-h766);"> 
+    <div class="slider__content" id="slider-content">
+      <div class="slider__images">
+        <div class="slider__images-item slider__images-item--active" data-id="1"><img src="\assets\imgs\photography-13.webp"/></div>
+        <div class="slider__images-item" data-id="2"><img src="\assets\imgs\photography-23.webp"/></div>
+        <div class="slider__images-item" data-id="3"><img src="\assets\imgs\photography-34.webp"/></div>
+        <div class="slider__images-item" data-id="4"><img src="\assets\imgs\photography-45.webp"/></div>
+        <div class="slider__images-item" data-id="5"><img src="\assets\imgs\photography-50.webp"/></div>
+      </div>
+      <div class="slider__text">
+        <div class="slider__text-item slider__text-item--active" data-id="1">
+          <div class="slider__text-item-head">
+            <h3>Creativity</h3>
+          </div>
+          <div class="slider__text-item-info">
+            <p>“And into the 3D spaces I go, to lose my mind and find my soul”</p>
+          </div>
+        </div>
+        <div class="slider__text-item" data-id="2">
+          <div class="slider__text-item-head">
+            <h3>Architecture</h3>
+          </div>
+          <div class="slider__text-item-info">
+            <p>“Beauty perishes in life, but is immortal in art”</p>
+          </div>
+        </div>
+        <div class="slider__text-item" data-id="3">
+          <div class="slider__text-item-head">
+            <h3>Imagination</h3>
+          </div>
+          <div class="slider__text-item-info">
+            <p>“There are 360 degrees, so why stick to one?” Zaha Hadid</p>
+          </div>
+        </div>
+        <div class="slider__text-item" data-id="4">
+          <div class="slider__text-item-head">
+            <h3>lifestyle</h3>
+          </div>
+          <div class="slider__text-item-info">
+            <p>“A building is not just a place to be but a way to be.” Frank Lloyd Wright</p>
+          </div>
+        </div>
+        <div class="slider__text-item" data-id="5">
+          <div class="slider__text-item-head">
+            <h3>Motivation</h3>
+          </div>
+          <div class="slider__text-item-info">
+            <p>“The most creative people are motivated by the grandest of problems that are presented before them.” Neil deGrasse Tyson</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="slider__nav">
+      <div class="slider__nav-arrows">
+        <div class="slider__nav-arrow slider__nav-arrow--left" id="left">to left</div>
+        <div class="slider__nav-arrow slider__nav-arrow--right" id="right">to right</div>
+      </div>
+      <div class="slider__nav-dots" id="slider-dots">
+        <div class="slider__nav-dot slider__nav-dot--active" data-id="1"></div>
+        <div class="slider__nav-dot" data-id="2"></div>
+        <div class="slider__nav-dot" data-id="3"></div>
+        <div class="slider__nav-dot" data-id="4"></div>
+        <div class="slider__nav-dot" data-id="5"></div>
+      </div>
+    </div>
+  </div>
+  <!-- partial -->
+
+<!--===================================tryyyyyyyyyyyy=================================-->
+        </div>
+    </div>
+</section></div>
+<!-- ===== slider start ===== -->
+<!-- ===== Header End ===== -->
+ <!-- ===== slider start ===== -->
+<div class="hero-sec-content">
+    <div class="contact-img" style="border-radius: 100px 100px / 120px; Max-height:350px; margin-top:10px;">
+        <div class="hero-sec-content">
+            <div class="slider-container">
+                <div class="slider3d">
+                    <div class="slide"><img src="./assets/imgs/photography-01.webp" alt="Photo 1"></div>
+                    <div class="slide"><img src="./assets/imgs/photography-02.webp" alt="Photo 2"></div>
+                    <div class="slide"><img src="./assets/imgs/photography-03.webp" alt="Photo 3"></div>
+                    <div class="slide"><img src="./assets/imgs/photography-04.webp" alt="Photo 4"></div>
+                    <div class="slide"><img src="./assets/imgs/photography-05.webp" alt="Photo 5"></div>
+                    <div class="slide"><img src="./assets/imgs/photography-06.webp" alt="Photo 6"></div>
+                    <div class="slide"><img src="./assets/imgs/photography-07.webp" alt="Photo 7"></div>
+                    <div class="slide"><img src="./assets/imgs/photography-08.webp" alt="Photo 8"></div>
+                    <div class="slide"><img src="./assets/imgs/photography-09.webp" alt="Photo 9"></div>
+                    <div class="slide"><img src="./assets/imgs/photography-10.webp" alt="Photo 10"></div>
+                    <div class="slide"><img src="./assets/imgs/photography-11.webp" alt="Photo 11"></div>
+                    <div class="slide"><img src="./assets/imgs/photography-12.webp" alt="Photo 12"></div>
+                    <div class="slide"><img src="./assets/imgs/photography-13.webp" alt="Photo 13"></div>
+                    <div class="slide"><img src="./assets/imgs/photography-14.webp" alt="Photo 14"></div>
+                    <div class="slide"><img src="./assets/imgs/photography-15.webp" alt="Photo 15"></div>
+                    <div class="slide"><img src="./assets/imgs/photography-16.webp" alt="Photo 16"></div>
+                    <div class="slide"><img src="./assets/imgs/photography-17.webp" alt="Photo 17"></div>
+                    <div class="slide"><img src="./assets/imgs/photography-18.webp" alt="Photo 18"></div>
+                    <div class="slide"><img src="./assets/imgs/photography-19.webp" alt="Photo 19"></div>
+                    <div class="slide"><img src="./assets/imgs/photography-20.webp" alt="Photo 20"></div>
+                    <div class="slide"><img src="./assets/imgs/photography-21.webp" alt="Photo 21"></div>
+                    <div class="slide"><img src="./assets/imgs/photography-22.webp" alt="Photo 22"></div>
+                    <div class="slide"><img src="./assets/imgs/photography-23.webp" alt="Photo 23"></div>
+                    <div class="slide"><img src="./assets/imgs/photography-24.webp" alt="Photo 24"></div>
+                    <div class="slide"><img src="./assets/imgs/photography-25.webp" alt="Photo 25"></div>
+                    <div class="slide"><img src="./assets/imgs/photography-26.webp" alt="Photo 26"></div>
+                    <div class="slide"><img src="./assets/imgs/photography-27.webp" alt="Photo 27"></div>
+                    <div class="slide"><img src="./assets/imgs/photography-28.webp" alt="Photo 28"></div>
+                    <div class="slide"><img src="./assets/imgs/photography-29.webp" alt="Photo 29"></div>
+                    <div class="slide"><img src="./assets/imgs/photography-30.webp" alt="Photo 30"></div>
+                    <div class="slide"><img src="./assets/imgs/photography-31.webp" alt="Photo 31"></div>
+                    <div class="slide"><img src="./assets/imgs/photography-32.webp" alt="Photo 32"></div>
+                    <div class="slide"><img src="./assets/imgs/photography-33.webp" alt="Photo 33"></div>
+                    <div class="slide"><img src="./assets/imgs/photography-34.webp" alt="Photo 34"></div>
+                    <div class="slide"><img src="./assets/imgs/photography-35.webp" alt="Photo 35"></div>
+                    <div class="slide"><img src="./assets/imgs/photography-36.webp" alt="Photo 36"></div>
+                    <div class="slide"><img src="./assets/imgs/photography-37.webp" alt="Photo 37"></div>
+                    <div class="slide"><img src="./assets/imgs/photography-38.webp" alt="Photo 38"></div>
+                    <div class="slide"><img src="./assets/imgs/photography-39.webp" alt="Photo 39"></div>
+                    <div class="slide"><img src="./assets/imgs/photography-40.webp" alt="Photo 40"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section></div>
+<!-- ===== slider start ===== -->
+
+                <!-- ===== Hero Section Start ===== -->
+                <section class="hero-sec" >
+<!--Test2----------------------------------------------------------------------------------------------------------------------->
+                    <!-- ===== Header Start ===== -->
+                    <header class="header-wrap scroll-animation" data-animation="slide_up">
+                        <div class="custom-row">
+                        <!-- ===== Local Time ===== -->
+                        <div class="header-local-time-box">
+                            <a href="index.html" ><img src="./assets/imgs/KA.png" alt="HTML tutorial" style="height:40px;"></a>
+                           
+                        </div>
+    
+                        <!-- ===== Humberg Menu ===== -->
+                        <div class="header-middle">
+                            <a href="contact.html" >
+                            <svg xmlns="http://www.w3.org/2000/svg" width="35" height="35" fill="currentColor" class="bi bi-person-lines-fill" viewBox="0 0 16 16">
+                                <path d="M6 8a3 3 0 1 0 0-6 3 3 0 0 0 0 6m-5 6s-1 0-1-1 1-4 6-4 6 3 6 4-1 1-1 1zM11 3.5a.5.5 0 0 1 .5-.5h4a.5.5 0 0 1 0 1h-4a.5.5 0 0 1-.5-.5m.5 2.5a.5.5 0 0 0 0 1h4a.5.5 0 0 0 0-1zm2 3a.5.5 0 0 0 0 1h2a.5.5 0 0 0 0-1zm0 3a.5.5 0 0 0 0 1h2a.5.5 0 0 0 0-1z"/>
+                              </svg>
+                            </a>
+                                
+                        </div>
+                                    
+    
+                        <!-- ===== Header Contact Button ===== -->
+                        <div class="header-right" >
+                       
+                            <a href="" class="theme-btn" style="max-height:40px;" >Plan du site</a>
+                        </div>
+    
+                        </div>
+                    </header>
+                    <!-- ===== Header End ===== -->
+    <!-- ===== Hero Section Content Start ===== -->
+                    <div class="hero-sec-content">
+                        
+                        <span class="available-status">
+                           THIS IS AN ARTIST SQUARE
+                        </span>
+
+                        <h1>
+                            <span><span class="timeline-anim scroll-animation" data-animation="slide_down">ABDELADIM</span></span>
+                            <span><span class="timeline-anim scroll-animation" data-animation="slide_down">KOUAOURI</span></span>
+                        </h1>
+                    </div>
+                    <!-- ===== Hero Section Content End ===== -->
+ 
+
+                    <!-- ===== Hero Footer Start ===== -->
+                    <div class="hero-footer-wrap scroll-from-bottom">
+                        <p>BASED IN CASABLANCA, MOROCCO</p>
+                        <div class="hero-footer-right">
+                            <a href="#" class="link-with-line">3D & GRAPHIC DESIGNER</a>
+                            <p>+ WEB DESIGNER</p>
+                        </div>
+                    </div>
+                    <!-- ===== Hero Footer End ===== -->
+
+                </section>
+                <!-- ===== Hero Section End ===== -->
+                    <!-- ===== Header End ===== -->
+ <div class="hero-sec-content">
+    <div class="contact-img" style="border-radius: 100px 100px / 120px; Max-height:350px; margin-top:10px; margin-Bottom:10px;">
+        <div class="hero-sec-content">
+            <div class="slider-container">
+                <div class="slider3d">
+                    <div class="slide"><img src="./assets/imgs/photography-41.webp" alt="Photo 1"></div>
+                    <div class="slide"><img src="./assets/imgs/photography-42.webp" alt="Photo 2"></div>
+                    <div class="slide"><img src="./assets/imgs/photography-43.webp" alt="Photo 3"></div>
+                    <div class="slide"><img src="./assets/imgs/photography-44.webp" alt="Photo 4"></div>
+                    <div class="slide"><img src="./assets/imgs/photography-45.webp" alt="Photo 5"></div>
+                    <div class="slide"><img src="./assets/imgs/photography-46.webp" alt="Photo 6"></div>
+                    <div class="slide"><img src="./assets/imgs/photography-47.webp" alt="Photo 7"></div>
+                    <div class="slide"><img src="./assets/imgs/photography-48.webp" alt="Photo 8"></div>
+                    <div class="slide"><img src="./assets/imgs/photography-49.webp" alt="Photo 9"></div>
+                    <div class="slide"><img src="./assets/imgs/photography-50.webp" alt="Photo 50"></div>
+                    <div class="slide"><img src="./assets/imgs/photography-51.webp" alt="Photo 55"></div>
+                    <div class="slide"><img src="./assets/imgs/photography-52.webp" alt="Photo 52"></div>
+                    <div class="slide"><img src="./assets/imgs/photography-53.webp" alt="Photo 53"></div>
+                    <div class="slide"><img src="./assets/imgs/photography-54.webp" alt="Photo 54"></div>
+                    <div class="slide"><img src="./assets/imgs/photography-55.webp" alt="Photo 55"></div>
+                    <div class="slide"><img src="./assets/imgs/photography-61.webp" alt="Photo 56"></div>
+                    <div class="slide"><img src="./assets/imgs/photography-57.webp" alt="Photo 57"></div>
+                    <div class="slide"><img src="./assets/imgs/photography-58.webp" alt="Photo 58"></div>
+                    <div class="slide"><img src="./assets/imgs/photography-59.webp" alt="Photo 59"></div>
+                    <div class="slide"><img src="./assets/imgs/photography-20.webp" alt="Photo 20"></div>
+                    <div class="slide"><img src="./assets/imgs/photography-25.webp" alt="Photo 25"></div>
+                    <div class="slide"><img src="./assets/imgs/photography-22.webp" alt="Photo 22"></div>
+                    <div class="slide"><img src="./assets/imgs/photography-63.webp" alt="Photo 23"></div>
+                    <div class="slide"><img src="./assets/imgs/photography-24.webp" alt="Photo 24"></div>
+                    <div class="slide"><img src="./assets/imgs/photography-25.webp" alt="Photo 25"></div>
+                    <div class="slide"><img src="./assets/imgs/photography-26.webp" alt="Photo 26"></div>
+                    <div class="slide"><img src="./assets/imgs/photography-27.webp" alt="Photo 27"></div>
+                    <div class="slide"><img src="./assets/imgs/photography-28.webp" alt="Photo 28"></div>
+                    <div class="slide"><img src="./assets/imgs/photography-29.webp" alt="Photo 29"></div>
+                    <div class="slide"><img src="./assets/imgs/photography-30.webp" alt="Photo 30"></div>
+                    <div class="slide"><img src="./assets/imgs/photography-31.webp" alt="Photo 31"></div>
+                    <div class="slide"><img src="./assets/imgs/photography-62.webp" alt="Photo 32"></div>
+                    <div class="slide"><img src="./assets/imgs/photography-33.webp" alt="Photo 33"></div>
+                    <div class="slide"><img src="./assets/imgs/photography-34.webp" alt="Photo 34"></div>
+                    <div class="slide"><img src="./assets/imgs/photography-35.webp" alt="Photo 35"></div>
+                    <div class="slide"><img src="./assets/imgs/photography-60.webp" alt="Photo 36"></div>
+                    <div class="slide"><img src="./assets/imgs/photography-37.webp" alt="Photo 37"></div>
+                    <div class="slide"><img src="./assets/imgs/photography-38.webp" alt="Photo 38"></div>
+                    <div class="slide"><img src="./assets/imgs/photography-39.webp" alt="Photo 39"></div>
+                    <div class="slide"><img src="./assets/imgs/photography-40.webp" alt="Photo 40"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section></div>
+<!-- ===== Contact End ===== -->
+
+             
+                <!-- ===== Full Image Start ===== -->
+                <div class="full-image-sec pt-30">
+                    <div class="full-image-box">
+                        <div class="photography-box">
+                            <!--<video src="./assets/imgs/vid-3.mp4" loop=loop muted=muted autoplay=autoplay playsinline=playsinline></video>-->
+                            <iframe width="100%" height="100%" src="https://www.youtube.com/embed/AyU39d1mlk4?autoplay=1" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen=allowfullscreen></iframe>
+                        </div>
+
+                    </div>
+                </div>
+                <!-- ===== Full Image End ===== -->
+                <!-- ===== Video Start ===== -->
+                <div class="video-sec" >
+<!--===================================================SLIDER START=========================================-->
+
+
+<div class="adel" style="min-height:550PX; height:550PX;">
+    <input type="radio" name="adel" title="slide1" checked="checked"  class="adel__nav"/>
+    <input type="radio" name="adel" title="slide2"  class="adel__nav"/>
+    <input type="radio" name="adel" title="slide3"  class="adel__nav"/>
+    <input type="radio" name="adel" title="slide4"  class="adel__nav"/>
+    <div class="adel__inner" style="min-height:550PX; height:550PX;">
+      <div class="adel__contents"> 
+        <p class="adel__txt"><img class="scaleDown" src="./assets/imgs/1.PNG" alt="01" /></p>
+      </div>
+      <div class="adel__contents">
+        <p class="adel__txt"><img class="scaleDown" src="./assets/imgs/2.PNG" alt="01" /></p>
+      </div>
+      <div class="adel__contents">
+        <p class="adel__txt"><img class="scaleDown" src="./assets/imgs/3.PNG" alt="01" /></p>
+      </div>
+      <div class="adel__contents">
+        <p class="adel__txt"><img class="scaleDown" src="./assets/imgs/4.PNG" alt="01" /></p>
+      </div>
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleDark" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleDark" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+  
+  <div class="button-container" >
+    <a href="Tel:+212638867874" class="theme-btn" style="background-color:#0582ca;">APPELLE MAINTENANT</a>
+  </div>
+
+<!--=================================================== SLIDER END =========================================-->
+                </div>
+                <!-- ===== Video End ===== -->
+                <!-- ===== Featured Work Start ===== -->
+                <section class="featured-work-sec" >
+                    <div class="section-header">
+                        <div class="left">
+                            <h3>
+                                <span><span class="timeline-anim scroll-animation" data-animation="slide_down">Mes</span></span>
+                                <span><span class="timeline-anim scroll-animation" data-animation="slide_down">Réalisations</span></span>
+                            </h3>
+                            <h5><BR>"Collaborez avec un professionnel et votre vie sera plus facile."</h5>
+                        </div>
+                        <div class="right">
+                            <p>
+                                Je ne me contente pas de copier! Bien sûr ! Je m'appuie sur ma créativité et mon imagination pour créer la beauté à partir des souhaits de mes clients.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- ===== Photography Start ===== -->
+                    <div class="photography-sec">
+                        <div class="photography-col">
+                            <div class="photography-box">
+                                <div class="photography-box-inner">
+                                    <img class="scaleDown" src="./assets/imgs/photography-23.WEBP" alt="01" />
+                                </div>
+                            </div>
+                        </div>
+                        <div class="photography-col photography-col2">
+                            <div class="photography-box">
+                                <div class="photography-box-inner">
+                                    <img class="scaleDown" src="./assets/imgs/photography-02.webp" alt="02" />
+                                </div>
+                            </div>
+                            <div class="photography-box">
+                                <img src="./assets/imgs/photography-03.webp" alt="03" />
+                            </div>
+                        </div>
+                        <div class="photography-col photography-col2">
+                            <div class="photography-inner-col">
+                                <div class="photography-box">
+                                    <img src="./assets/imgs/photography-04.webp" alt="04" />
+                                </div>
+                                <div class="photography-box">
+                                    <img src="./assets/imgs/photography-06.webp" alt="06" />  
+                                </div>
+
+                            </div>
+                            <div class="photography-box">
+                                <div class="photography-box-inner">
+                                    <img class="scaleDown" src="./assets/imgs/photography-05.webp" alt="05" />
+                                </div>
+                            </div>
+                        </div>
+                        <div class="photography-col">
+                            <div class="photography-box">
+                                 <!--360-->
+                                 <iframe width="100%" height="100%" src="https://momento360.com/e/u/3c3135bde1e3466fa61a949f061dbd37?utm_campaign=embed&utm_source=other&heading=0&pitch=0&field-of-view=75&size=medium&display-plan=true"></iframe>
+                                       
+                            </div>
+                        </div>
+                        <div class="photography-col photography-col2">
+                            <div class="photography-box">
+                                <div class="photography-box-inner">
+                                    <img class="scaleDown" src="./assets/imgs/photography-07.webp" alt="07" />
+                                </div>
+                            </div>
+                            <div class="photography-inner-col">
+                                <div class="photography-box">
+                                    <img src="./assets/imgs/photography-08.webp" alt="08" />
+                                </div>
+                                <div class="photography-box">
+                                    <img src="./assets/imgs/photography-09.webp" alt="09" />
+                                </div>
+                                <div class="photography-box">
+                                    <img src="./assets/imgs/photography-10.webp" alt="10" />
+                                </div>
+                                <div class="photography-box">
+                                    <img src="./assets/imgs/photography-11.webp" alt="11" />
+                                </div>
+                                <div class="photography-box">
+                                    <img src="./assets/imgs/photography-42.webp" alt="12" />
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- ===== Photography End ===== -->
+
+                </section>
+                <!-- ===== Featured Work End ===== -->
+                <!-- ===== About Start ===== -->
+                <section class="about-sec">
+                    <div class="section-header2">
+                        <h3 class="title sticky-statement2 scroll-animation" data-animation="slide_and_scale">
+                            <span class="transform-anim"><span class="timeline-anim scroll-animation" data-animation="slide_down">MORE ABOUT</span></span>
+                            <span class="transform-anim"><span class="timeline-anim scroll-animation" data-animation="slide_down">ABDELADIM©</span></span>
+                        </h3>
+                    </div>
+
+                    <div class="about-bottom-content-wrap">
+                        <div class="img-box">
+                            <div class="img-box-inner">
+                                <img data-jarallax-element="-20 0" src="./assets/imgs/me.jpg" alt="About" />
+                            </div>
+                        </div>
+                        <div class="about-bottom-content">
+                            <div>
+                                <h4>JE SUIS UN DESIGNER INNOVANT ET UN ARTISTE 3D À CASABLANCA. <br />Ma passion pour l'esthétique minimaliste, la typographie élégante et le design intuitif transparaît clairement dans mon travail.</h4>
+                            </div>
+                            <p>
+                                Je suis à la pointe des outils sans code qui me permettent de donner vie à mes visions créatives. Bien que mes méthodes ne soient pas conventionnelles, mon dévouement à l'artisanat est sans précédent.
+                                Je m'épanouis à trouver des  <i>"solutions inattendues"</i> et je crois qu'avec la bonne perspective,
+                                le design peut élever l'expérience humaine.
+                            </p>
+                            <p class="responsive-mode">I'm on the edge of no-code tools that allow me to bring my creativity to life.</p>
+                           
+                            <a href="Tel:+212638867874" class="theme-btn" style="background-color:#0582ca;">APPELLE MAINTENANT</a>
+                        </div>
+                    </div>
+                </section>
+                <!-- ===== About End ===== -->
+                <!-- ===== Partner Start ===== -->
+                <div class="partner-sec">
+                    <ul>
+                        <li>
+                            <a href="#" class="partner-box">
+                                <div class="partner-box-inner">
+                                    <img src="./assets/imgs/partner-1.svg" alt="Partner" />
+                                </div>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#" class="partner-box">
+                                <div class="partner-box-inner">
+                                    <img src="./assets/imgs/partner-2.svg" alt="Partner" />
+                                </div>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#" class="partner-box">
+                                <div class="partner-box-inner">
+                                    <img src="./assets/imgs/partner-3.svg" alt="Partner" />
+                                </div>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#" class="partner-box">
+                                <div class="partner-box-inner">
+                                    <img src="./assets/imgs/partner-4.svg" alt="Partner" />
+                                </div>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#" class="partner-box">
+                                <div class="partner-box-inner">
+                                    <img src="./assets/imgs/partner-5.svg" alt="Partner" />
+                                </div>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#" class="partner-box">
+                                <div class="partner-box-inner">
+                                    <img src="./assets/imgs/partner-6.svg" alt="Partner" />
+                                </div>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#" class="partner-box">
+                                <div class="partner-box-inner">
+                                    <img src="./assets/imgs/partner-7.svg" alt="Partner" />
+                                </div>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#" class="partner-box">
+                                <div class="partner-box-inner">
+                                    <img src="./assets/imgs/partner-1.svg" alt="Partner" />
+                                </div>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#" class="partner-box">
+                                <div class="partner-box-inner">
+                                    <img src="./assets/imgs/partner-2.svg" alt="Partner" />
+                                </div>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#" class="partner-box">
+                                <div class="partner-box-inner">
+                                    <img src="./assets/imgs/partner-3.svg" alt="Partner" />
+                                </div>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#" class="partner-box">
+                                <div class="partner-box-inner">
+                                    <img src="./assets/imgs/partner-4.svg" alt="Partner" />
+                                </div>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#" class="partner-box">
+                                <div class="partner-box-inner">
+                                    <img src="./assets/imgs/partner-5.svg" alt="Partner" />
+                                </div>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#" class="partner-box">
+                                <div class="partner-box-inner">
+                                    <img src="./assets/imgs/partner-6.svg" alt="Partner" />
+                                </div>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#" class="partner-box">
+                                <div class="partner-box-inner">
+                                    <img src="./assets/imgs/partner-7.svg" alt="Partner" />
+                                </div>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#" class="partner-box">
+                                <div class="partner-box-inner">
+                                    <img src="./assets/imgs/partner-1.svg" alt="Partner" />
+                                </div>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#" class="partner-box">
+                                <div class="partner-box-inner">
+                                    <img src="./assets/imgs/partner-2.svg" alt="Partner" />
+                                </div>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#" class="partner-box">
+                                <div class="partner-box-inner">
+                                    <img src="./assets/imgs/partner-3.svg" alt="Partner" />
+                                </div>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#" class="partner-box">
+                                <div class="partner-box-inner">
+                                    <img src="./assets/imgs/partner-4.svg" alt="Partner" />
+                                </div>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#" class="partner-box">
+                                <div class="partner-box-inner">
+                                    <img src="./assets/imgs/partner-5.svg" alt="Partner" />
+                                </div>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#" class="partner-box">
+                                <div class="partner-box-inner">
+                                    <img src="./assets/imgs/partner-6.svg" alt="Partner" />
+                                </div>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#" class="partner-box">
+                                <div class="partner-box-inner">
+                                    <img src="./assets/imgs/partner-7.svg" alt="Partner" />
+                                </div>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+                <!-- ===== Partner End ===== -->
+                <!-- ===== Experience Start ===== -->
+                <section class="experience-sec">
+                    <div class="section-header">
+                        <div class="left">
+                            <h3>
+                                <span><span class="timeline-anim scroll-animation" data-animation="slide_down">MES</span></span>
+                                <span><span class="timeline-anim scroll-animation" data-animation="slide_down">COMPÉTENCES</span></span>
+                            </h3>
+                        </div>
+                    </div>
+
+                    <!-- ==== Experience lists ==== -->
+                    <div class="experience-list-wrap">
+                        <div class="experience-lists">
+                            <div class="experience-box">
+                                <div class="experience-button-box">
+                                    <a href="#" class="experience-button">
+                                        <svg width="18px" height="18px" stroke-width="1.5" viewBox="0 0 24 24"
+                                             fill="none" xmlns="http://www.w3.org/2000/svg"
+                                             color="rgba(214, 214, 215, 0.7)">
+                                            <path d="M6 12h6m6 0h-6m0 0V6m0 6v6" stroke="currentColor"
+                                                  stroke-linecap="round" stroke-linejoin="round"></path>
+                                        </svg>
+                                    </a>
+                                </div>
+                                <h4>
+                                    <span>(1)</span>
+                                    <span>INTERIOR & EXTERIOR DESIGN</span>
+                                </h4>
+                                <p>Conception créative d'espaces intérieurs et extérieurs, fusionnant style, fonctionnalité et esthétique harmonieuse.</p>
+                            </div>
+                            <div class="experience-box">
+                                <div class="experience-button-box">
+                                    <a href="#" class="experience-button">
+                                        <svg width="18px" height="18px" stroke-width="1.5" viewBox="0 0 24 24"
+                                             fill="none" xmlns="http://www.w3.org/2000/svg"
+                                             color="rgba(214, 214, 215, 0.7)">
+                                            <path d="M6 12h6m6 0h-6m0 0V6m0 6v6" stroke="currentColor"
+                                                  stroke-linecap="round" stroke-linejoin="round"></path>
+                                        </svg>
+                                    </a>
+                                </div>
+                                <h4>
+                                    <span>(2)</span>
+                                    <span>WEB DESIGN</span>
+                                </h4>
+                                <p>Conception web professionnelle créant des interfaces intuitives et esthétiques avec des animations et micro-interactions pour une expérience enrichie de plaisir.</p>
+                            </div>
+                            <div class="experience-box">
+                                <div class="experience-button-box">
+                                    <a href="#" class="experience-button">
+                                        <svg width="18px" height="18px" stroke-width="1.5" viewBox="0 0 24 24"
+                                             fill="none" xmlns="http://www.w3.org/2000/svg"
+                                             color="rgba(214, 214, 215, 0.7)">
+                                            <path d="M6 12h6m6 0h-6m0 0V6m0 6v6" stroke="currentColor"
+                                                  stroke-linecap="round" stroke-linejoin="round"></path>
+                                        </svg>
+                                    </a>
+                                </div>
+                                <h4>
+                                    <span>(3)</span>
+                                    <span>3D RENDERING</span>
+                                </h4>
+                                <p>Création de représentations visuelles détaillées et réalistes des espaces ou d'environnements en photos et vidéos.</p>
+                            </div>
+                        </div>
+
+                        <div class="experience-lists2">
+                            <div class="experience-box">
+                                <div class="experience-button-box">
+                                    <a href="#" class="experience-button">
+                                        <svg width="18px" height="18px" stroke-width="1.5" viewBox="0 0 24 24"
+                                             fill="none" xmlns="http://www.w3.org/2000/svg"
+                                             color="rgba(214, 214, 215, 0.7)">
+                                            <path d="M6 12h6m6 0h-6m0 0V6m0 6v6" stroke="currentColor"
+                                                  stroke-linecap="round" stroke-linejoin="round"></path>
+                                        </svg>
+                                    </a>
+                                </div>
+                                <h4>
+                                    <span>(4)</span>
+                                    <span>GRAPHIC DESIGN <span class="pro">PRO</span></span>
+                                </h4>
+                                <p>
+                                    Conception graphique innovante et professionnelle pour communiquer efficacement
+                                    des idées et des messages visuels percutants.
+                                </p>
+                            </div>
+                            <div class="experience-box">
+                                <div class="experience-button-box">
+                                    <a href="#" class="experience-button">
+                                        <svg width="18px" height="18px" stroke-width="1.5" viewBox="0 0 24 24"
+                                             fill="none" xmlns="http://www.w3.org/2000/svg"
+                                             color="rgba(214, 214, 215, 0.7)">
+                                            <path d="M6 12h6m6 0h-6m0 0V6m0 6v6" stroke="currentColor"
+                                                  stroke-linecap="round" stroke-linejoin="round"></path>
+                                        </svg>
+                                    </a>
+                                </div>
+                                <h4>
+                                    <span>(5)</span>
+                                    <span>BIM MODELING</span>
+                                </h4>
+                                <p>
+                                    Modélisation précise en BIM pour concevoir, construire et gérer
+                                    efficacement des projets architecturaux et d'infrastructure.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+                <!-- ===== Experience End ===== -->
+                <!-- ===== Motivation Start ===== -->
+                <section class="motivation-sec">
+                    <div class="custom-row">
+                        <div class="left">
+                            <h3>MOTIVATION</h3>
+                        </div>
+                        <div class="right">
+                            <div class="motivation-content">
+                                <p>
+                                    Le design est bien plus qu'un métier : c'est un exutoire pour concrétiser votre vision.
+                                    Cela me donne le pouvoir de transformer une idée en réalité.
+                                    Mes créations racontent des histoires,  <i>
+                                        "renforcent des marques"
+                                    </i>et peuvent changer des vies. Avec l'évolution technologique,
+                                    les possibilités sont infinies. Je travaille avec flexibilité,
+                                    que ce soit à distance ou dans un environnement d'agence stimulant.
+                                    Rien n'égale l'excitation de voir mes créations prendre vie.
+                                </p>
+                                <p>
+                                    En tant que <i>
+                                        "3D et web designer"
+                                    </i><i>
+                                        , j'explore l'intersection de l'art et de la technologie
+                                        pour façonner des expériences numériques captivantes qui informent, divertissent et inspirent.
+                                        Chaque jour est unique : des croquis de mise en page un jour, du codage de modèles réactifs le lendemain.
+                                        La conception web me maintient constamment alerte et créatif!
+                                    </i>
+                                </p>
+                                <img src="./assets/imgs/signature.png" alt="Signature" />
+                            </div>
+                        </div>
+                    </div>
+                </section>
+                <!-- ===== Motivation End ===== -->
+
+                <!-- ===== Full Image Start ===== -->
+                <div class="full-image-sec">
+                    <div class="full-image-box">
+                        <!-- SLIDER SERVICES START -->
+                        <div id="carouselExampleDark" class="carousel carousel-dark slide" style="min-height: 100%; height: 100%; max-height: 100%;">
+                            <div class="carousel-indicators">
+                              <button type="button" data-bs-target="#carouselExampleDark" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                              <button type="button" data-bs-target="#carouselExampleDark" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                              <button type="button" data-bs-target="#carouselExampleDark" data-bs-slide-to="2" aria-label="Slide 3"></button>
+                              <button type="button" data-bs-target="#carouselExampleDark" data-bs-slide-to="3" aria-label="Slide 4"></button>
+                              <button type="button" data-bs-target="#carouselExampleDark" data-bs-slide-to="4" aria-label="Slide 5"></button>
+                              <button type="button" data-bs-target="#carouselExampleDark" data-bs-slide-to="5" aria-label="Slide 6"></button>
+                              <button type="button" data-bs-target="#carouselExampleDark" data-bs-slide-to="6" aria-label="Slide 7"></button>
+                              <button type="button" data-bs-target="#carouselExampleDark" data-bs-slide-to="7" aria-label="Slide 8"></button>
+                              <button type="button" data-bs-target="#carouselExampleDark" data-bs-slide-to="8" aria-label="Slide 9"></button>
+                              <button type="button" data-bs-target="#carouselExampleDark" data-bs-slide-to="9" aria-label="Slide 10"></button>
+                              <button type="button" data-bs-target="#carouselExampleDark" data-bs-slide-to="10" aria-label="Slide 11"></button>
+                            </div>
+                            <div class="carousel-inner">
+                              <div class="carousel-item active" data-bs-interval="10000" >
+                                <img src="./assets/imgs/S-1.png" class="d-block w-100" alt="Slide 1" >
+                              </div>
+                              <div class="carousel-item" data-bs-interval="2000">
+                                <img src="./assets/imgs/S-2.png" class="d-block w-100" alt="Slide 2">
+                              </div>
+                              <div class="carousel-item">
+                                <img src="./assets/imgs/S-3.png" class="d-block w-100" alt="Slide 3">
+                              </div>
+                              <div class="carousel-item">
+                                <img src="./assets/imgs/S-4.png" class="d-block w-100" alt="Slide 4">
+                              </div>
+                              <div class="carousel-item">
+                                <img src="./assets/imgs/S-5.png" class="d-block w-100" alt="Slide 5">
+                              </div>
+                              <div class="carousel-item">
+                                <img src="./assets/imgs/S-6.png" class="d-block w-100" alt="Slide 6">
+                              </div>
+                              <div class="carousel-item">
+                                <img src="./assets/imgs/S-7.png" class="d-block w-100" alt="Slide 7">
+                              </div>
+                              <div class="carousel-item">
+                                <img src="./assets/imgs/S-8.png" class="d-block w-100" alt="Slide 8">
+                              </div>
+                              <div class="carousel-item">
+                                <img src="./assets/imgs/S-9.png" class="d-block w-100" alt="Slide 9">
+                              </div>
+                              <div class="carousel-item">
+                                <img src="./assets/imgs/S-10.png" class="d-block w-100" alt="Slide 10">
+                              </div>
+                              <div class="carousel-item">
+                                <img src="./assets/imgs/S-11.png" class="d-block w-100" alt="Slide 11">
+                              </div>
+                            </div>
+                            <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleDark" data-bs-slide="prev">
+                              <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                              <span class="visually-hidden">Previous</span>
+                            </button>
+                            <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleDark" data-bs-slide="next">
+                              <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                              <span class="visually-hidden">Next</span>
+                            </button>
+                          </div>
+                          
+<!-- SLIDER SERVICES END -->
+</div>
+                </div>
+                <!-- ===== Full Image End ===== -->
+
+                <!-- ===== Experience2 Start ===== -->
+                <section class="experience2-sec sticky-elem-sec">
+                    <div class="custom-row">
+                        <div class="left">
+                            <h3 class="sticky-statement">EXPERIENCES</h3>
+                        </div>
+
+                        <div class="right">
+                            <div class="experience2-lists">
+
+                                <div class="experience2-box">
+                                    <div class="experience2-box-header">
+                                        3DProject - France
+                                    </div>
+                                    <div class="experience2-box-body">
+                                        <h4>Bim Modeleur - Graphic designer<span>2024 - PRESENT</span></h4>
+                                        <p>
+                                            3DP réalise l’ensemble des documents graphiques,
+                                            jusqu’à des représentations 3D pour que le bâtiment imaginé par l’architecte soit construit avec précision,
+                                            suivant les demandes contractuelles du constructeur.
+                                        </p>
+                                    </div>
+                                </div>
+
+                                <div class="experience2-box">
+                                    <div class="experience2-box-header">
+                                        Kaliti - France
+                                    </div>
+                                    <div class="experience2-box-body">
+                                        <h4>GRAPHIC & WEB DESIGNER <span>2023 – 2024</span></h4>
+                                        <p>Kaliti permet à ses clients de pilotez la qualité des travaux et le SAV de leurs chantiers en toute sérénité.</p>
+                                    </div>
+                                </div>
+                                <div class="experience2-box">
+                                    <div class="experience2-box-header">
+                                        FREELANCE
+                                    </div>
+                                    <div class="experience2-box-body">
+                                        <h4>3D & WEB DESIGNER <span>2014 – 2024</span></h4>
+                                        <p>
+                                            Apporter créativité, expertise technique et passion pour le design à chaque projet.
+                                        </p>
+                                    </div>
+                                </div>
+
+                                <div class="experience2-box">
+                                    <div class="experience2-box-header">
+                                        DWP - Design with Purpose - Casablanca
+                                    </div>
+                                    <div class="experience2-box-body">
+                                        <h4>Chef de projet de design et d'aménagement CMC-Laayoune. <span>2022 – 2023</span></h4>
+                                        <p>
+                                            DWP et le leader des grands projets de design au maroc.
+                                        </p>
+                                    </div>
+                                </div>
+                                <div class="experience2-box">
+                                    <div class="experience2-box-header">
+                                        CIBMAR - Casablanca
+                                    </div>
+                                    <div class="experience2-box-body">
+                                        <h4>3D projeteur & RES. DE SYNTHESE - TANJA WATER FRONT <span>2020 – 2021</span></h4>
+                                        <p>
+                                            CIBMAR est une grande société de construction et d'améngement.
+                                        </p>
+                                    </div>
+                                </div>
+                                <div class="experience2-box">
+                                    <div class="experience2-box-header">
+                                        Ouassini Architect - Rabat
+                                    </div>
+                                    <div class="experience2-box-body">
+                                        <h4>3D projeteur & RES. DE SYNTHESE<span>2019 – 2020</span></h4>
+                                        <p>
+                                            Ouassini Architect est un cabinet d'architecture basé à Rabat et à Tanger.
+                                        </p>
+                                    </div>
+                                </div>
+
+
+                            </div>
+                        </div>
+                    </div>
+                </section>
+                <!-- ===== Experience2 End ===== -->
+                <!-- ===== Favourite Stack Start ===== -->
+                <section class="favourite-stack-sec sticky-elem-sec">
+                    <div class="custom-row">
+                        <div class="left">
+                            <h3 class="sticky-statement4">
+                                LOGICIELS
+                                <br />
+                                D'ARCHITECTURE 2D & 3D
+                            </h3>
+                        </div>
+                        <div class="right">
+                            <div class="favourite-stack-lists">
+
+                                <div class="favourite-stack-box">
+                                    <div class="favourite-stack-box-left">
+                                        <div class="icon">
+                                            <img src="./assets/imgs/FRAMER.webp" alt="WEBFLOW" />
+                                        </div>
+                                    </div>
+                                    <div class="content">
+                                        <h4>Revit</h4>
+                                        <div class="content-body">
+                                            <h4>Logiciel de conception de bâtiment <span>95%</span></h4>
+                                            <p>
+                                                Revit est un logiciel de conception de bâtiment édité par la société américaine Autodesk qui permet
+                                                de créer un modèle en 3D d'un bâtiment pour créer divers documents nécessaires à sa construction (plan, perspective, ...).
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="favourite-stack-box">
+                                    <div class="favourite-stack-box-left">
+                                        <div class="icon">
+                                            <img src="./assets/imgs/figma.webp" alt="figma" />
+                                        </div>
+                                    </div>
+                                    <div class="content">
+                                        <h4>Archicad</h4>
+                                        <div class="content-body">
+                                            <h4>Logiciel de conception de bâtiment <span>98%</span></h4>
+                                            <p>
+                                                Archicad est un logiciel d'architecture
+                                                qui permet de modéliser un bâtiment en 3D puis d'établir divers
+                                                documents nécessaires à sa construction (plans, coupes, élévations, perspectives, listes d'objets...).
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="favourite-stack-box">
+                                    <div class="favourite-stack-box-left">
+                                        <div class="icon">
+                                            <img src="./assets/imgs/js.webp" alt="figma" />
+                                        </div>
+                                    </div>
+                                    <div class="content">
+                                        <h4>Lumion</h4>
+                                        <div class="content-body">
+                                            <h4>Rendus 3D photo-réalistes<span>100%</span></h4>
+                                            <p>
+                                                Lumion est le logiciel de visualisation 3D temps réel et rendus 3D photo-réalistes
+                                                adapté aux grands projets architecturaux, d’aménagements urbains et paysagers..
+
+                                                Lumion permet donc de naviguer en Temps Réel dans son projet et de simuler l’environnement avec un réalisme époustouflant.
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="favourite-stack-box">
+                                    <div class="favourite-stack-box-left">
+                                        <div class="icon">
+                                            <img src="./assets/imgs/apple.webp" alt="figma" />
+                                        </div>
+                                    </div>
+                                    <div class="content">
+                                        <h4>Autocad</h4>
+                                        <div class="content-body">
+                                            <h4>Logiciel de conception de bâtiment<span>100%</span></h4>
+                                            <p>
+                                                AutoCAD est un logiciel de dessin assisté par ordinateur,le plus répandu dans le monde. Il permet à son utilisateur de créer des plans en 2D et 3D.
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+
+
+
+
+
+                                <div class="favourite-stack-box">
+                                    <div class="favourite-stack-box-left">
+                                        <div class="icon">
+                                            <img src="./assets/imgs/playstation.webp" alt="playstation" />
+                                        </div>
+                                    </div>
+                                    <div class="content">
+                                        <h4>Adobe</h4>
+                                        <div class="content-body">
+                                            <h4>Design graphic et montage<span>95%</span></h4>
+                                            <p>
+                                                Des logiciels graphiques et de montage vidéo et audio (InDesign, Acrobat, Photoshop, Illustrator et Adobe Audition).
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+
+                       
+                </section>
+                <!-- ===== Favourite Stack End ===== -->
+                <div class="button-container">
+                <a href="cv.html" class="theme-btn" style="background-color:#0582ca;">TELECHARGER MON CV</a>
+            </div>   
+                <!-- ===== Testimonial Start ===== -->
+                <section class="testimonial-sec">
+                    <div class="section-header3">
+                        <h3 class="title">
+                            <span>TRUSTED BY</span>
+                            <span>NATIONAL BRANDS</span>
+                        </h3>
+                    </div>
+
+                    <div class="testimonial-list-wrap">
+
+                        <ul class="testimonial-anim-boxes">
+                            <li class="testimonial-box">
+                                <div class="testimonial-header">
+
+                                    <div class="testimonial-author-box">
+                                        <img src="./assets/imgs/testimonial-1.webp" alt="Testimonial" />
+                                        <div class="testimonial-author-content">
+                                            <h4>M. MOHSSIN</h4>
+                                            <h5>PROMOTEUR IMMOBILIER, KENITRA</h5>
+                                        </div>
+                                    </div>
+
+                                </div>
+                                <div class="testimonial-content">
+                                    <p>
+                                        "Depuis que nous travaillons avec Abdeladim,
+                                        la qualité de nos projets ne cesse de s'améliorer.
+                                        Chaque nouvelle collaboration apporte des idées innovantes et surprenantes."
+                                    </p>
+                                </div>
+                            </li>
+                            <li class="testimonial-box">
+                                <div class="testimonial-header">
+
+                                    <div class="testimonial-author-box">
+                                        <img src="./assets/imgs/testimonial-2.webp" alt="Testimonial" />
+                                        <div class="testimonial-author-content">
+                                            <h4>Mme Sofia</h4>
+                                            <h5>Design Manager, kadoso</h5>
+                                        </div>
+                                    </div>
+
+                                </div>
+                                <div class="testimonial-content">
+                                    <p>
+                                        "La collaboration à distance avec Abdeladim est totalement fiable.
+                                        Ses solutions de design web et 3D sont toujours innovantes et parfaitement adaptées à nos besoins."
+                                    </p>
+                                </div>
+                            </li>
+                            <li class="testimonial-box">
+                                <div class="testimonial-header">
+
+                                    <div class="testimonial-author-box">
+                                        <img src="./assets/imgs/testimonial-3.webp" alt="Testimonial" />
+                                        <div class="testimonial-author-content">
+                                            <h4>M. Eljirari</h4>
+                                            <h5>PROMOTEUR IMMOBILIER, TETOUAN</h5>
+                                        </div>
+                                    </div>
+
+                                </div>
+                                <div class="testimonial-content">
+                                    <p>
+                                        "Avec Abdeladim, nous constatons une nette évolution de la qualité que nous recevons de sa part.
+                                        Sa capacité à proposer des nouveautés et à résoudre nos problèmes à distance est impressionnante,
+                                        il a parfaitement capturé l’essence de notre marque."
+                                    </p>
+                                </div>
+                            </li>
+                            <li class="testimonial-box">
+                                <div class="testimonial-header">
+
+                                    <div class="testimonial-author-box">
+                                        <img src="./assets/imgs/testimonial-1.webp" alt="Testimonial" />
+                                        <div class="testimonial-author-content">
+                                            <h4>M. MOHSSIN</h4>
+                                            <h5>PROMOTEUR IMMOBILIER, KENITRA</h5>
+                                        </div>
+                                    </div>
+
+                                </div>
+                                <div class="testimonial-content">
+                                    <p>
+                                        "Depuis que nous travaillons avec Abdeladim,
+                                        la qualité de nos projets ne cesse de s'améliorer.
+                                        Chaque nouvelle collaboration apporte des idées innovantes et surprenantes."
+                                    </p>
+                                </div>
+                            </li>
+                            <li class="testimonial-box">
+                                <div class="testimonial-header">
+
+                                    <div class="testimonial-author-box">
+                                        <img src="./assets/imgs/testimonial-2.webp" alt="Testimonial" />
+                                        <div class="testimonial-author-content">
+                                            <h4>Mme Sofia</h4>
+                                            <h5>Design Manager, kadoso</h5>
+                                        </div>
+                                    </div>
+
+                                </div>
+                                <div class="testimonial-content">
+                                    <p>
+                                        "La collaboration à distance avec Abdeladim est totalement fiable.
+                                        Ses solutions de design web et 3D sont toujours innovantes et parfaitement adaptées à nos besoins."
+                                    </p>
+                                </div>
+                            </li>
+                            <li class="testimonial-box">
+                                <div class="testimonial-header">
+
+                                    <div class="testimonial-author-box">
+                                        <img src="./assets/imgs/testimonial-3.webp" alt="Testimonial" />
+                                        <div class="testimonial-author-content">
+                                            <h4>M. Eljirari</h4>
+                                            <h5>PROMOTEUR IMMOBILIER, TETOUAN</h5>
+                                        </div>
+                                    </div>
+
+                                </div>
+                                <div class="testimonial-content">
+                                    <p>
+                                        "Avec Abdeladim, nous constatons une nette évolution de la qualité que nous recevons de sa part.
+                                        Sa capacité à proposer des nouveautés et à résoudre nos problèmes à distance est impressionnante,
+                                        il a parfaitement capturé l’essence de notre marque."
+                                    </p>
+                                </div>
+                            </li>
+                            <li class="testimonial-box">
+                                <div class="testimonial-header">
+
+                                    <div class="testimonial-author-box">
+                                        <img src="./assets/imgs/testimonial-1.webp" alt="Testimonial" />
+                                        <div class="testimonial-author-content">
+                                            <h4>M. MOHSSIN</h4>
+                                            <h5>PROMOTEUR IMMOBILIER, KENITRA</h5>
+                                        </div>
+                                    </div>
+
+                                </div>
+                                <div class="testimonial-content">
+                                    <p>
+                                        "Depuis que nous travaillons avec Abdeladim,
+                                        la qualité de nos projets ne cesse de s'améliorer.
+                                        Chaque nouvelle collaboration apporte des idées innovantes et surprenantes."
+                                    </p>
+                                </div>
+                            </li>
+                            <li class="testimonial-box">
+                                <div class="testimonial-header">
+
+                                    <div class="testimonial-author-box">
+                                        <img src="./assets/imgs/testimonial-2.webp" alt="Testimonial" />
+                                        <div class="testimonial-author-content">
+                                            <h4>Mme Sofia</h4>
+                                            <h5>Design Manager, kadoso</h5>
+                                        </div>
+                                    </div>
+
+                                </div>
+                                <div class="testimonial-content">
+                                    <p>
+                                        "La collaboration à distance avec Abdeladim est totalement fiable.
+                                        Ses solutions de design web et 3D sont toujours innovantes et parfaitement adaptées à nos besoins."
+                                    </p>
+                                </div>
+                            </li>
+                            <li class="testimonial-box">
+                                <div class="testimonial-header">
+
+                                    <div class="testimonial-author-box">
+                                        <img src="./assets/imgs/testimonial-3.webp" alt="Testimonial" />
+                                        <div class="testimonial-author-content">
+                                            <h4>M. Eljirari</h4>
+                                            <h5>PROMOTEUR IMMOBILIER, TETOUAN</h5>
+                                        </div>
+                                    </div>
+
+                                </div>
+                                <div class="testimonial-content">
+                                    <p>
+                                        "Avec Abdeladim, nous constatons une nette évolution de la qualité que nous recevons de sa part.
+                                        Sa capacité à proposer des nouveautés et à résoudre nos problèmes à distance est impressionnante,
+                                        il a parfaitement capturé l’essence de notre marque."
+                                    </p>
+                                </div>
+                            </li>
+                        </ul>
+
+                        <ul class="testimonial-anim-boxes testimonial2-anim-boxes">
+                            <li class="testimonial-box">
+                                <div class="testimonial-header">
+
+                                    <div class="testimonial-author-box">
+                                        <img src="./assets/imgs/testimonial-4.webp" alt="Testimonial" />
+                                        <div class="testimonial-author-content">
+                                            <h4>M. ADNAN</h4>
+                                            <h5>ENTREPRENEUR, RABAT</h5>
+                                        </div>
+                                    </div>
+
+                                </div>
+                                <div class="testimonial-content">
+                                    <p>
+                                        "Les designs 3D de Abdeladim montrent une
+                                        évolution constante en termes de qualité. Sa capacité à
+                                        résoudre nos problèmes est remarquable et rassurante."
+                                    </p>
+                                </div>
+                            </li>
+                            <li class="testimonial-box">
+                                <div class="testimonial-header">
+
+                                    <div class="testimonial-author-box">
+                                        <img src="./assets/imgs/testimonial-5.webp" alt="Testimonial" />
+                                        <div class="testimonial-author-content">
+                                            <h4>M. ALI</h4>
+                                            <h5>Design Manager, TANGER</h5>
+                                        </div>
+                                    </div>
+
+                                </div>
+                                <div class="testimonial-content">
+                                    <p>
+                                        "Nous sommes toujours agréablement surpris par les nouvelles propositions de Abdeladim.
+                                        Sa réactivité et son professionnalisme font une grande différence pour nos projets."
+                                    </p>
+                                </div>
+                            </li>
+                            <li class="testimonial-box">
+                                <div class="testimonial-header">
+
+                                    <div class="testimonial-author-box">
+                                        <img src="./assets/imgs/testimonial-6.webp" alt="Testimonial" />
+                                        <div class="testimonial-author-content">
+                                            <h4>M. ABDERRAHIM</h4>
+                                            <h5>DIRECTEUR TECHNIAUE, RABAT</h5>
+                                        </div>
+                                    </div>
+
+                                </div>
+                                <div class="testimonial-content">
+                                    <p>
+                                        "À chaque nouveau projet,
+                                        Abdeladim propose des nouveautés qui dépassent nos attentes.
+                                        Sa réactivité et fluidité sont impressionnantes, facilitant notre travail."
+                                    </p>
+                                </div>
+                            </li>
+                            <li class="testimonial-box">
+                                <div class="testimonial-header">
+
+                                    <div class="testimonial-author-box">
+                                        <img src="./assets/imgs/testimonial-4.webp" alt="Testimonial" />
+                                        <div class="testimonial-author-content">
+                                            <h4>M. ADNAN</h4>
+                                            <h5>ENTREPRENEUR, RABAT</h5>
+                                        </div>
+                                    </div>
+
+                                </div>
+                                <div class="testimonial-content">
+                                    <p>
+                                        "Les designs 3D de Abdeladim montrent une
+                                        évolution constante en termes de qualité. Sa capacité à
+                                        résoudre nos problèmes est remarquable et rassurante."
+                                    </p>
+                                </div>
+                            </li>
+                            <li class="testimonial-box">
+                                <div class="testimonial-header">
+
+                                    <div class="testimonial-author-box">
+                                        <img src="./assets/imgs/testimonial-5.webp" alt="Testimonial" />
+                                        <div class="testimonial-author-content">
+                                            <h4>M. ALI</h4>
+                                            <h5>Design Manager, TANGER</h5>
+                                        </div>
+                                    </div>
+
+                                </div>
+                                <div class="testimonial-content">
+                                    <p>
+                                        "Nous sommes toujours agréablement surpris par les nouvelles propositions de Abdeladim.
+                                        Sa réactivité et son professionnalisme font une grande différence pour nos projets."
+                                    </p>
+                                </div>
+                            </li>
+                            <li class="testimonial-box">
+                                <div class="testimonial-header">
+
+                                    <div class="testimonial-author-box">
+                                        <img src="./assets/imgs/testimonial-6.webp" alt="Testimonial" />
+                                        <div class="testimonial-author-content">
+                                            <h4>M. ABDERRAHIM</h4>
+                                            <h5>DIRECTEUR TECHNIAUE, RABAT</h5>
+                                        </div>
+                                    </div>
+
+                                </div>
+                                <div class="testimonial-content">
+                                    <p>
+                                        "À chaque nouveau projet,
+                                        Abdeladim propose des nouveautés qui dépassent nos attentes.
+                                        Sa réactivité et fluidité sont impressionnantes, facilitant notre travail."
+                                    </p>
+                                </div>
+                            </li>
+                            <li class="testimonial-box">
+                                <div class="testimonial-header">
+
+                                    <div class="testimonial-author-box">
+                                        <img src="./assets/imgs/testimonial-4.webp" alt="Testimonial" />
+                                        <div class="testimonial-author-content">
+                                            <h4>M. ADNAN</h4>
+                                            <h5>ENTREPRENEUR, RABAT</h5>
+                                        </div>
+                                    </div>
+
+                                </div>
+                                <div class="testimonial-content">
+                                    <p>
+                                        "Les designs 3D de Abdeladim montrent une
+                                        évolution constante en termes de qualité. Sa capacité à
+                                        résoudre nos problèmes est remarquable et rassurante."
+                                    </p>
+                                </div>
+                            </li>
+                            <li class="testimonial-box">
+                                <div class="testimonial-header">
+
+                                    <div class="testimonial-author-box">
+                                        <img src="./assets/imgs/testimonial-5.webp" alt="Testimonial" />
+                                        <div class="testimonial-author-content">
+                                            <h4>M. ALI</h4>
+                                            <h5>Design Manager, TANGER</h5>
+                                        </div>
+                                    </div>
+
+                                </div>
+                                <div class="testimonial-content">
+                                    <p>
+                                        "Nous sommes toujours agréablement surpris par les nouvelles propositions de Abdeladim.
+                                        Sa réactivité et son professionnalisme font une grande différence pour nos projets."
+                                    </p>
+                                </div>
+                            </li>
+                            <li class="testimonial-box">
+                                <div class="testimonial-header">
+
+                                    <div class="testimonial-author-box">
+                                        <img src="./assets/imgs/testimonial-6.webp" alt="Testimonial" />
+                                        <div class="testimonial-author-content">
+                                            <h4>M. ABDERRAHIM</h4>
+                                            <h5>DIRECTEUR TECHNIAUE, RABAT</h5>
+                                        </div>
+                                    </div>
+
+                                </div>
+                                <div class="testimonial-content">
+                                    <p>
+                                        "À chaque nouveau projet,
+                                        Abdeladim propose des nouveautés qui dépassent nos attentes.
+                                        Sa réactivité et fluidité sont impressionnantes, facilitant notre travail."
+                                    </p>
+                                </div>
+                            </li>
+                        </ul>
+
+                    </div>
+                </section>
+                <!-- ===== Testimonial End ===== -->
+                <!-- ===== Full Image Start ===== -->
+                <div class="full-image-sec">
+                    <div class="full-image-box">
+                       <!--360-->
+                       <iframe width="100%" height="100%" 
+                       src="https://momento360.com/e/u/dd3bc656d0d949e79d777c6ca0fb5c35?utm_campaign=embed&utm_source=other&heading=0&pitch=0&field-of-view=75&size=medium&display-plan=true"></iframe>
+                                       
+                            
+                    </div>
+                </div>
+                <!-- ===== Full Image End ===== -->
+                <!-- ===== FAQ Start ===== -->
+                <section class="faq-sec">
+                    <div class="section-header3">
+                        <h3 class="title">
+                            <span><span class="timeline-anim scroll-animation" data-animation="slide_down">QUESTIONS FRÉQUEMMENT </span></span>
+                            <span><span class="timeline-anim scroll-animation" data-animation="slide_down">POSÉES</span></span>
+                        </h3>
+                    </div>
+
+                    <div class="accordion faq-wrap" id="accordionExample">
+                        <div class="accordion-item faq-item">
+                            <h2 class="accordion-header" id="headingOne">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                        data-bs-target="#collapseOne" aria-expanded="false" aria-controls="collapseOne">
+                                    DANS QUELS DOMAINES VOUS SPÉCIALISEZ-VOUS?<i class="las la-plus"></i>
+                                </button>
+                            </h2>
+                            <div id="collapseOne" class="accordion-collapse collapse" aria-labelledby="headingOne"
+                                 data-bs-parent="#accordionExample">
+                                <div class="accordion-body">
+                                    <p>
+                                        J'ai une vaste expérience dans différents domaines du design,
+                                        avec une expertise particulière en design architectural 3D, design graphique et web design.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item faq-item">
+                            <h2 class="accordion-header" id="headingTwo">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                        data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                                    QUELS SERVICES PROPOSEZ-VOUS EN TANT QUE DESIGNER?<i class="las la-plus"></i>
+                                </button>
+                            </h2>
+                            <div id="collapseTwo" class="accordion-collapse collapse" aria-labelledby="headingTwo"
+                                 data-bs-parent="#accordionExample">
+                                <div class="accordion-body">
+                                    <p>
+                                        En tant que designer, je propose une large gamme de services incluant la conception architecturale intérieure et extérieure en 2D et 3D,
+                                        le design graphique, la conception web, l'image de marque, l'illustration, et bien plus encore.
+                                        Mon objectif est de créer des solutions créatives et personnalisées qui communiquent efficacement vos besoins et vos souhaits.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item faq-item">
+                            <h2 class="accordion-header" id="headingThree">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                        data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+                                    POUVEZ-VOUS DONNER DES EXEMPLES DE VOS TRAVAUX ANTÉRIEURS? <i class="las la-plus"></i>
+                                </button>
+                            </h2>
+                            <div id="collapseThree" class="accordion-collapse collapse" aria-labelledby="headingThree"
+                                 data-bs-parent="#accordionExample">
+                                <div class="accordion-body">
+                                    <p>
+                                        Absolument! Vous pouvez parcourir mon portfolio sur ce site pour voir une sélection de mes projets précédents.
+                                        Chaque projet met en valeur mes capacités de conception et mon approche créative à travers divers médiums et industries.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item faq-item">
+                            <h2 class="accordion-header" id="headingFour">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                        data-bs-target="#collapseFour" aria-expanded="false" aria-controls="collapseFour">
+                                    COMMENT ABORDEZ-VOUS LES PROJETS DE BRANDING? <i class="las la-plus"></i>
+                                </button>
+                            </h2>
+                            <div id="collapseFour" class="accordion-collapse collapse" aria-labelledby="headingFour"
+                                 data-bs-parent="#accordionExample">
+                                <div class="accordion-body">
+                                    <p>
+                                        En ce qui concerne les projets de branding, je crois qu'il faut approfondir la compréhension de l'identité de marque du client,
+                                        de son public cible et de son positionnement sur le marché. Je m'efforce de créer des identités visuelles cohérentes qui
+                                        communiquent efficacement les valeurs et la personnalité de la marque à travers divers points de contact, y compris les logos,
+                                        les palettes de couleurs, la typographie et les directives de la marque.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item faq-item">
+                            <h2 class="accordion-header" id="headingFive">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                        data-bs-target="#collapseFive" aria-expanded="false" aria-controls="collapseFive">
+                                    POUVEZ-VOUS ME GUIDER À TRAVERS VOTRE PROCESSUS DE CONCEPTION? <i class="las la-plus"></i>
+                                </button>
+                            </h2>
+                            <div id="collapseFive" class="accordion-collapse collapse" aria-labelledby="headingFive"
+                                 data-bs-parent="#accordionExample">
+                                <div class="accordion-body">
+                                    <p>
+                                        Certainement! Mon processus de conception implique généralement de comprendre les besoins et les objectifs du client,
+                                        de mener des recherches, de réfléchir à des idées, d'esquisser des concepts,
+                                        d'affiner les conceptions et de livrer des produits finaux de haute qualité.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item faq-item">
+                            <h2 class="accordion-header" id="headingSix">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                        data-bs-target="#collapseSix" aria-expanded="false" aria-controls="collapseSix">
+                                    QUELS LOGICIELS ET OUTILS UTILISEZ-VOUS POUR VOS CRÉATIONS? <i class="las la-plus"></i>
+                                </button>
+                            </h2>
+                            <div id="collapseSix" class="accordion-collapse collapse" aria-labelledby="headingSix"
+                                 data-bs-parent="#accordionExample">
+                                <div class="accordion-body">
+                                    <p>
+                                        Je suis compétent dans l'utilisation de logiciels de conception architecturale pour
+                                        la création de plans 2D et de maquettes 3D, tels que Revit et ArchiCAD, ainsi que Lumion
+                                        pour les rendus. Pour le développement, j'utilise généralement Visual Studio, et en ce qui
+                                        concerne le design graphique, je maîtrise les outils standards tels que Adobe Creative Suite
+                                        (Photoshop, Illustrator, InDesign..)
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+                <!-- ===== FAQ End ===== -->
+                <!-- ===== CTA Start ===== -->
+                <section class="cta-sec">
+                    <div class="section-header2">
+                        <h3 class="title">
+                            <span>LET'S WORK</span>
+                            <span>TOGETHER</span>
+                        </h3>
+                        <a href="Tel:+212638867874" class="theme-btn" style="background-color:#0582ca;">APPELLE MAINTENANT</a>
+                    </div>
+
+                    <div class="cta-content about-bottom-content-wrap">
+                        <div class="img-box">
+                            <div class="img-box-inner">
+                                <img data-jarallax-element="-20 0" src="./assets/imgs/me.jpg" alt="About" />
+                            </div>
+                        </div>
+                        <div class="about-bottom-content">
+                            <div>
+                                <p>
+                                    BASÉ À CASABLANCA, JE SUIS UN GRAPHIC DESIGNER INNOVANT ET ARTISTE 3D. <br />
+                                    MA PASSION POUR L'ESTHÉTIQUE MINIMALISTE, LA TYPOGRAPHIE ÉLÉGANTE <br />
+                                    ET LE DESIGN INTUITIF EST ÉVIDENTE DANS MON TRAVAIL.
+                                </p>
+                            </div>
+                            <ul class="social-links">
+                                
+                                <li>
+                                    <a href="https://www.instagram.com/smcf_design/" target="INSTA">
+                                        <img src="./assets/imgs/instagram.svg" alt="insta" style="height:30px; width:30px; " />
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="https://wa.me/message/TXMDW2D37EVRA1" target="WHATSAPP">
+                                        <img src="./assets/imgs/whatsapp.svg" alt="insta" style="height:30px; width:30px; " />
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="https://www.behance.net/kouaouri" target="BEHANCE">
+                                        <img src="./assets/imgs/behance.svg" alt="insta" style="height:30px; width:30px; "/>
+                                        
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </section>
+                <!-- ===== CTA End ===== -->
+                <!-- ===== Footer Start ===== -->
+                <footer class="footer-area">
+                    <div class="section-header2">
+                        <h3 class="title sticky-statement2 scroll-animation" data-animation="slide_and_scale">
+                            <span class="transform-anim"><span class="timeline-anim scroll-animation" data-animation="slide_down">MORE </span></span>
+                            <span class="transform-anim"><span class="timeline-anim scroll-animation" data-animation="slide_down">TO EXPLORE
+                                <!--HEART BULL-->
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-chat-heart-fill" viewBox="0 0 16 16">
+                                    <path d="M8 15c4.418 0 8-3.134 8-7s-3.582-7-8-7-8 3.134-8 7c0 1.76.743 3.37 1.97 4.6-.097 1.016-.417 2.13-.771 2.966-.079.186.074.394.273.362 2.256-.37 3.597-.938 4.18-1.234A9 9 0 0 0 8 15m0-9.007c1.664-1.711 5.825 1.283 0 5.132-5.825-3.85-1.664-6.843 0-5.132"/>
+                                  </svg>
+
+                            </span></span>
+                        </h3>
+                    </div>
+                    <div class="copyright">
+                        <p>&copy;Made with <i class="fa fa-heart" style="font-size:21px;color:red"></i> by Abdeladim KOUAOURI</p>
+                        <div class="right">
+                            <a href="#" id="back-to-top">GO BACK TO TOP</a>
+                        </div>
+                    </div>
+                </footer>
+                <!-- ===== Footer End ===== -->
+
+            </div>
+        </div>
+        <!-- ===== Smooth Scroll End ===== -->
+        <!-- ===== Experience Popup Start ===== -->
+        <div class="experience-popup">
+            <div class="experience-popup-content-wrap">
+
+                <div class="close-experience-popup-btn">
+                    <svg width="24px" height="24px" stroke-width="1.5" viewBox="0 0 24 24" fill="none"
+                         xmlns="http://www.w3.org/2000/svg" color="rgba(214, 214, 215, 0.7)">
+                        <path d="M6 12h6m6 0h-6m0 0V6m0 6v6" stroke="currentColor" stroke-linecap="round"
+                              stroke-linejoin="round"></path>
+                    </svg>
+                </div>
+
+                <div class="experience-popup-content">
+                    <div class="experience-popup-header">
+                        <span class="price">STARTS AT $3,999</span>
+                        <h3>WEB DESIGN</h3>
+                    </div>
+                    <p>Web designing is one my high end skill<br /> that i give to my customers.</p>
+                    <div class="experience-popup-features">
+                        <h4>KEY FEATURES</h4>
+                        <div class="experience-popup-feature-lists">
+                            <div class="experience-popup-feature">
+                                <span>(1)</span> Web Application Design
+                            </div>
+                            <div class="experience-popup-feature">
+                                <span>(2)</span> Responsive Design
+                            </div>
+                            <div class="experience-popup-feature">
+                                <span>(3)</span> Animation Effects
+                            </div>
+                        </div>
+                    </div>
+                    <div class="experience-popup-btns">
+                        <a href="#" class="theme-btn2">Get started</a>
+                        <a href="#" class="theme-btn3">E-Mail</a>
+                    </div>
+                </div>
+                <div class="experience-popup-img">
+                    <img src="./assets/imgs/exp-popup.jpeg" alt="experience" />
+                </div>
+            </div>
+        </div>
+        <!-- ===== Experience Popup End ===== -->
+
+    </main>
+    <!-- ===== Main End ===== -->
+    <!-- ===== Scripts ===== -->
+   <script src="./assets/js/jquery.js"></script>
+    <script src="./assets/js/bootstrap.bundle.min.js"></script>
+    <script src="./assets/js/gsap.min.js"></script>
+    <script src="./assets/js/ScrollTrigger.min.js"></script>
+    <script src="./assets/js/ScrollToPlugin.min.js"></script>
+    <script src="./assets/js/ScrollSmoother.min.js"></script>
+    <script src="./assets/js/SplitText.min.js"></script>
+    <script src="./assets/js/jarallax.js"></script>
+    <script src="./assets/js/jarallax-element.min.js"></script>
+    <script src="./assets/js/main.js"></script>
+    <script src="./assets/js/themescroll.js"></script>
+    <script src="./assets/js/Script-morph.js"></script>
+    <script src="./assets/js/Script-slider.js"></script>
+    <script  src="./script.js"></script>
+    <script  src="./script3d.js"></script>
+    <script src="https://cdn.emailjs.com/dist/email.min.js"></script>
+
+       <!-- ===== Scripts FOR SLIDER===== -->
+
+    
+       <script>
+        document.addEventListener('DOMContentLoaded', (event) => {
+            const slides = document.querySelectorAll('.slide');
+            slides.forEach((slide, index) => {
+                slide.addEventListener('mouseenter', () => {
+                    const currentIndex = index;
+                    const prevIndex = index > 0 ? index - 1 : slides.length - 1;
+                    const nextIndex = index < slides.length - 1 ? index + 1 : 0;
+
+                    slides[prevIndex].style.height = '375px'; // Augmentation de la hauteur du slide précédent
+                    slides[prevIndex].style.borderRadius = '10px'; // Maintien du border-radius du slide précédent
+
+                    slides[nextIndex].style.height = '375px'; // Augmentation de la hauteur du slide suivant
+                    slides[nextIndex].style.borderRadius = '10px'; // Maintien du border-radius du slide suivant
+                });
+
+                slide.addEventListener('mouseleave', () => {
+                    const currentIndex = index;
+                    const prevIndex = index > 0 ? index - 1 : slides.length - 1;
+                    const nextIndex = index < slides.length - 1 ? index + 1 : 0;
+
+                    slides[prevIndex].style.height = '350px'; // Réinitialisation de la hauteur du slide précédent
+                    slides[prevIndex].style.borderRadius = '10px'; // Maintien du border-radius du slide précédent
+
+                    slides[nextIndex].style.height = '350px'; // Réinitialisation de la hauteur du slide suivant
+                    slides[nextIndex].style.borderRadius = '10px'; // Maintien du border-radius du slide suivant
+                });
+            });
+        });
+    </script>
+   
+    <script>
+/* slider services*/
+let currentIndex = 0;
+
+const slider = document.querySelector('.ronaldo-slider');
+const slides = document.querySelectorAll('.ronaldo-slide');
+
+function autoSlide() {
+    currentIndex++;
+    if (currentIndex >= slides.length) {
+        currentIndex = 0;
+    }
+    slider.style.transform = `translateX(-${currentIndex * 100}%)`;
+}
+
+setInterval(autoSlide, 3000); // Change slide every 3 seconds
+
+
+    </script>
+</body>
+
+</html>
